@@ -3,7 +3,8 @@
 from __future__ import annotations
 
 import os
-from urllib.parse import urljoin
+import re
+from urllib.parse import unquote, urljoin, urlparse
 
 
 def abs_url(base: str, href: str | None) -> str:
@@ -51,6 +52,35 @@ def build_session():
     return AsyncDynamicSession(network_idle=True)
 
 
-def output_path(default: str) -> str:
-    """مكان ملف النتائج، ويتغيّر من المتغير OUTPUT."""
-    return os.environ.get("OUTPUT", default)
+def slugify(text: str | None, max_len: int = 80) -> str:
+    """يجهّز نص يصلح يكون اسم ملف: مسافات ورموز تبقى - بدون تكرار."""
+    text = str(text or "").strip()
+    text = re.sub(r"[\s_]+", "-", text)
+    text = re.sub(r"[^\w\u0600-\u06FF-]", "-", text)
+    text = re.sub(r"-{2,}", "-", text).strip("-")
+    return text[:max_len].strip("-")
+
+
+def playlist_name(response, fallback: str = "", suffixes: tuple[str, ...] = ()) -> str:
+    """اسم قائمة التشغيل من الصفحة الرئيسية: og:title ثم <title> ثم آخر جزء من الرابط."""
+    name = text_of(response.css('meta[property="og:title"]::attr(content)').get())
+    if not name:
+        name = text_of(response.css("title::text").get())
+    if not name:
+        path = unquote(urlparse(response.url).path.rstrip("/"))
+        name = path.split("/")[-1] if path else ""
+
+    name = name.strip()
+    for suffix in suffixes:
+        if suffix and name.endswith(suffix):
+            name = name[: -len(suffix)].strip(" -–—|")
+    return name or fallback
+
+
+def output_file(owner: str, name: str, fallback: str = "") -> str:
+    """مسار المخرجات: $OUTPUT_DIR/<صاحب العنكبوت>/<اسم قائمة التشغيل>.jsonl"""
+    base = os.environ.get("OUTPUT_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "outputs")
+    folder = os.path.join(base, slugify(owner) or "unknown")
+    os.makedirs(folder, exist_ok=True)
+    filename = slugify(name) or slugify(fallback) or "output"
+    return os.path.join(folder, f"{filename}.jsonl")

@@ -1,10 +1,9 @@
 # -*- coding: utf-8 -*-
 import logging
-from urllib.parse import urljoin
 
 from scrapling.spiders import Spider, Response
 
-from utils import abs_url, build_session, output_path, parse_duration, text_of
+from utils import abs_url, build_session, output_file, parse_duration, playlist_name, text_of
 
 logger = logging.getLogger(__name__)
 
@@ -23,6 +22,8 @@ LINK_SELECTOR = "div.d-flex.align-items-center.utility__padding__left--2em a::at
 
 class khaledalsabtMp3Spider(Spider):
     name = "khaledalsabt_mp3_spider"
+    owner = "خالد-السبت"
+    playlist = ""
     allowed_domains = {"khaledalsabt.com"}
     start_urls = [START_URL]
     concurrent_requests = 1
@@ -35,6 +36,13 @@ class khaledalsabtMp3Spider(Spider):
 
     async def parse(self, response: Response):
         """صفحة تصنيف: نجيب كل قسم، ولو فيه صفحة تالية نكمل عليها."""
+        if not self.playlist:
+            self.playlist = playlist_name(
+                response,
+                fallback=self.name,
+                suffixes=("- الموقع الرسمي للشيخ أ. د. خالد السبت",),
+            )
+
         for category in response.css(CATEGORY_SELECTOR):
             url = abs_url(response.url, category.css(LINK_SELECTOR).get())
             title = text_of(category.css(TITLE_SELECTOR).get())
@@ -103,5 +111,8 @@ class khaledalsabtMp3Spider(Spider):
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
-    result = khaledalsabtMp3Spider().start()
-    result.items.to_jsonl(output_path("khaledalsabt_mp3_links.json"))
+    spider = khaledalsabtMp3Spider()
+    result = spider.start()
+    target = output_file(spider.owner, spider.playlist, spider.name)
+    result.items.to_jsonl(target)
+    print(f"Saved to {target}")

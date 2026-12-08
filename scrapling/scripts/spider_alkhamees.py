@@ -3,13 +3,15 @@ import logging
 
 from scrapling.spiders import Spider, Response
 
-from utils import abs_url, build_session, output_path, parse_duration, text_of
+from utils import abs_url, build_session, output_file, parse_duration, playlist_name, text_of
 
 logger = logging.getLogger(__name__)
 
 
 class OthmanalkhameesM4aSpider(Spider):
     name = "Othmanalkhamees_m4a_spider"
+    owner = "عثمان-الخميس"
+    playlist = ""
     allowed_domains = {"othmanalkhamees.com"}
     start_urls = ["https://www.othmanalkhamees.com/lesson/562"]
     concurrent_requests = 1
@@ -21,6 +23,13 @@ class OthmanalkhameesM4aSpider(Spider):
         manager.add("default", build_session())
 
     async def parse(self, response: Response):
+        if not self.playlist:
+            self.playlist = playlist_name(
+                response,
+                fallback=self.name,
+                suffixes=(" - الشيخ عثمان الخميس",),
+            )
+
         links = response.css('a[href*="part="]::attr(href)').getall()
 
         for href in links:
@@ -51,5 +60,8 @@ class OthmanalkhameesM4aSpider(Spider):
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
-    result = OthmanalkhameesM4aSpider().start()
-    result.items.to_jsonl(output_path("Alkhamees_m4a_links.json"))
+    spider = OthmanalkhameesM4aSpider()
+    result = spider.start()
+    target = output_file(spider.owner, spider.playlist, spider.name)
+    result.items.to_jsonl(target)
+    print(f"Saved to {target}")
