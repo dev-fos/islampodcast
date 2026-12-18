@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>دروس في العقيدة | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+    <description>سلسلة «دروس في العقيدة» ضمن «دروس و محاضرات» من دروس الشيخ عبد العزيز بن باز رحمه الله.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:46:14 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>دروس في العقيدة | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>دروس في العقيدة | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">دروس في العقيدة - anwa3_tawheed</guid>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+      <title>التوحيد فضله وأنواعه وحكمه</title>
+      <description>• سلسلة : دروس في العقيدة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:16 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_aqida/anwa3_tawheed.mp3" type="audio/mpeg" length="57310571" />
+      <a10:updated>2024-06-17T10:58:16Z</a10:updated>
+      <itunes:duration>3582</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>التوحيد فضله وأنواعه وحكمه</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس في العقيدة - aqeda_sunna</guid>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+      <title>عقيدة أهل السنة والجماعة</title>
+      <description>• سلسلة : دروس في العقيدة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:16 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_aqida/aqeda_sunna.mp3" type="audio/mpeg" length="87770595" />
+      <a10:updated>2024-06-17T10:58:16Z</a10:updated>
+      <itunes:duration>5486</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>عقيدة أهل السنة والجماعة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس في العقيدة - qwa3ed_arba3</guid>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+      <title>شرح القواعد الأربع</title>
+      <description>• سلسلة : دروس في العقيدة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:58 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_aqida/qwa3ed_arba3.mp3" type="audio/mpeg" length="39939069" />
+      <a10:updated>2024-06-17T10:58:58Z</a10:updated>
+      <itunes:duration>2485</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>شرح القواعد الأربع</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس في العقيدة - fadl_aleslam</guid>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+      <title>شرح كتاب فضل الإسلام</title>
+      <description>• سلسلة : دروس في العقيدة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:58 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_aqida/fadl_aleslam.mp3" type="audio/mpeg" length="57386024" />
+      <a10:updated>2024-06-17T10:59:58Z</a10:updated>
+      <itunes:duration>3576</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>شرح كتاب فضل الإسلام</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/40/دروس-في-العقيدة</link>
+    </item>
+  </channel>
+</rss>

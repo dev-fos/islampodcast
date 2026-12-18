@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>سنن ابن ماجه | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    <description>شرح وتعليق على كتاب «سنن ابن ماجه» للمؤلف محمد بن يزيد ابن ماجه، يتناوله الشيخ عبد العزيز بن باز رحمه الله بالبيان والتفصيل.
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1198</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:46:00 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>سنن ابن ماجه | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>سنن ابن ماجه | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">سنن ابن ماجه - sunan_ibnmaja01</guid>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+      <title>01 من حديث: (حر وعبد)</title>
+      <description>• كتاب : سنن ابن ماجه
+
+• المؤلف : محمد بن يزيد ابن ماجه
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1198
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:02:08 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/sunan_ibnmaja/sunan_ibnmaja01.mp3" type="audio/mpeg" length="11831293" />
+      <a10:updated>2024-06-17T12:02:08Z</a10:updated>
+      <itunes:duration>739</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 من حديث: (حر وعبد)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سنن ابن ماجه - sunan_ibnmaja02</guid>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+      <title>02 من حديث: (من صلى بين المغرب والعشاء)</title>
+      <description>• كتاب : سنن ابن ماجه
+
+• المؤلف : محمد بن يزيد ابن ماجه
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1198
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:00:58 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/sunan_ibnmaja/sunan_ibnmaja02.mp3" type="audio/mpeg" length="14713659" />
+      <a10:updated>2024-06-17T12:00:58Z</a10:updated>
+      <itunes:duration>920</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 من حديث: (من صلى بين المغرب والعشاء)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سنن ابن ماجه - sunan_ibnmaja03</guid>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+      <title>03 من حديث: (إذا كانت ليلة النصف من شعبان، فقوموا ليلها وصوموا نهارها)</title>
+      <description>• كتاب : سنن ابن ماجه
+
+• المؤلف : محمد بن يزيد ابن ماجه
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1198
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:01:37 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/sunan_ibnmaja/sunan_ibnmaja03.mp3" type="audio/mpeg" length="12626294" />
+      <a10:updated>2024-06-17T12:01:37Z</a10:updated>
+      <itunes:duration>789</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 من حديث: (إذا كانت ليلة النصف من شعبان، فقوموا ليلها وصوموا نهارها)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سنن ابن ماجه - sunan_ibnmaja 04</guid>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+      <title>04 من حديث: (ما من رجل يذنب ذنبا فيتوضأ فيحسن الوضوء ثم يصلي ركعتين)</title>
+      <description>• كتاب : سنن ابن ماجه
+
+• المؤلف : محمد بن يزيد ابن ماجه
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1198
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:01:20 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/sunan_ibnmaja/sunan_ibnmaja%2004.mp3" type="audio/mpeg" length="4097188" />
+      <a10:updated>2024-06-17T12:01:20Z</a10:updated>
+      <itunes:duration>256</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 من حديث: (ما من رجل يذنب ذنبا فيتوضأ فيحسن الوضوء ثم يصلي ركعتين)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سنن ابن ماجه - sunan_ibnmaja05</guid>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+      <title>05 من حديث: (فرض الله على أمتي خمسين صلاة فرجعت بذلك)</title>
+      <description>• كتاب : سنن ابن ماجه
+
+• المؤلف : محمد بن يزيد ابن ماجه
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1198
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:01:01 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/sunan_ibnmaja/sunan_ibnmaja05.mp3" type="audio/mpeg" length="11516173" />
+      <a10:updated>2024-06-17T12:01:01Z</a10:updated>
+      <itunes:duration>720</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 من حديث: (فرض الله على أمتي خمسين صلاة فرجعت بذلك)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سنن ابن ماجه - sunan_ibnmaja06</guid>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+      <title>06 من حديث: (صلاة في مسجدي هذا أفضل من ألف صلاة فيما سواه إلا المسجد الحرام)</title>
+      <description>• كتاب : سنن ابن ماجه
+
+• المؤلف : محمد بن يزيد ابن ماجه
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1198
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:01:00 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/sunan_ibnmaja/sunan_ibnmaja06.mp3" type="audio/mpeg" length="14763479" />
+      <a10:updated>2024-06-17T12:01:00Z</a10:updated>
+      <itunes:duration>923</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 من حديث: (صلاة في مسجدي هذا أفضل من ألف صلاة فيما سواه إلا المسجد الحرام)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/71/سنن-ابن-ماجه</link>
+    </item>
+  </channel>
+</rss>

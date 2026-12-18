@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>شرح الأصول الثلاثة (الشرح الثالث) | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+    <description>شرح وتعليق على كتاب «الأصول الثلاثة» للمؤلف محمد بن عبد الوهاب، يتناوله الشيخ عبد العزيز بن باز رحمه الله بالبيان والتفصيل.
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/11126</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:46:08 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>شرح الأصول الثلاثة (الشرح الثالث) | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>شرح الأصول الثلاثة (الشرح الثالث) | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">شرح الأصول الثلاثة (الشرح الثالث) - الأصول01</guid>
+      <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+      <title>الدرس الأول</title>
+      <description>• كتاب : الأصول الثلاثة
+
+• المؤلف : محمد بن عبد الوهاب
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/11126
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:43:13 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/osol_thalatha3/%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%8401.mp3" type="audio/mpeg" length="24994048" />
+      <a10:updated>2024-06-17T11:43:13Z</a10:updated>
+      <itunes:duration>3124</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الدرس الأول</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">شرح الأصول الثلاثة (الشرح الثالث) - الأصول02</guid>
+      <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+      <title>الدرس الثاني</title>
+      <description>• كتاب : الأصول الثلاثة
+
+• المؤلف : محمد بن عبد الوهاب
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/11126
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:42:30 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/osol_thalatha3/%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%8402.mp3" type="audio/mpeg" length="13859584" />
+      <a10:updated>2024-06-17T11:42:30Z</a10:updated>
+      <itunes:duration>1732</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الدرس الثاني</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">شرح الأصول الثلاثة (الشرح الثالث) - الأصول03</guid>
+      <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+      <title>الدرس الثالث</title>
+      <description>• كتاب : الأصول الثلاثة
+
+• المؤلف : محمد بن عبد الوهاب
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/11126
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:42:37 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/osol_thalatha3/%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%8403.mp3" type="audio/mpeg" length="18785344" />
+      <a10:updated>2024-06-17T11:42:37Z</a10:updated>
+      <itunes:duration>2348</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الدرس الثالث</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/126/شرح-الاصول-الثلاثة-الشرح-الثالث</link>
+    </item>
+  </channel>
+</rss>

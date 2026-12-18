@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>أحاديث من الإذاعة | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    <description>سلسلة «أحاديث من الإذاعة» ضمن «دروس و محاضرات» من دروس الشيخ عبد العزيز بن باز رحمه الله.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:46:18 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>أحاديث من الإذاعة | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>أحاديث من الإذاعة | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_05</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>واجبات الحج</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:09 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_05.mp3" type="audio/mpeg" length="24360750" />
+      <a10:updated>2024-06-17T10:58:09Z</a10:updated>
+      <itunes:duration>1523</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>واجبات الحج</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_06</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الاستفادة من العطلة الصيفية</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:27 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_06.mp3" type="audio/mpeg" length="12665416" />
+      <a10:updated>2024-06-17T10:58:27Z</a10:updated>
+      <itunes:duration>792</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الاستفادة من العطلة الصيفية</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_07_1</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>التربية الإسلامية</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 16 Apr 2025 19:39:41 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_07_1.mp3" type="audio/mpeg" length="11797193" />
+      <a10:updated>2025-04-16T19:39:41Z</a10:updated>
+      <itunes:duration>737</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>التربية الإسلامية</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_08</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الحج والعمرة</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:21 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_08.mp3" type="audio/mpeg" length="11134431" />
+      <a10:updated>2024-06-17T10:58:21Z</a10:updated>
+      <itunes:duration>696</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الحج والعمرة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_09</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الحج</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:27 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_09.mp3" type="audio/mpeg" length="11877563" />
+      <a10:updated>2024-06-17T10:58:27Z</a10:updated>
+      <itunes:duration>742</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الحج</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_10</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الحلف بغير الله</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:06 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_10.mp3" type="audio/mpeg" length="345" />
+      <a10:updated>2024-06-17T10:58:06Z</a10:updated>
+      <itunes:duration></itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الحلف بغير الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_11</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الخصال الحميدة</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:24 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_11.mp3" type="audio/mpeg" length="9669902" />
+      <a10:updated>2024-06-17T10:58:24Z</a10:updated>
+      <itunes:duration>604</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الخصال الحميدة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_12</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الصلاة في الإسلام</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:10 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_12.mp3" type="audio/mpeg" length="11584991" />
+      <a10:updated>2024-06-17T10:58:10Z</a10:updated>
+      <itunes:duration>724</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الصلاة في الإسلام</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_13</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الطلاق البدعي والطلاق السني</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:20 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_13.mp3" type="audio/mpeg" length="9471372" />
+      <a10:updated>2024-06-17T10:58:20Z</a10:updated>
+      <itunes:duration>592</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الطلاق البدعي والطلاق السني</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_14</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الطلاق الشرعي</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:23 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_14.mp3" type="audio/mpeg" length="10434768" />
+      <a10:updated>2024-06-17T10:58:23Z</a10:updated>
+      <itunes:duration>652</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الطلاق الشرعي</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_15</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>الطمأنينة في الصلاة</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:10 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_15.mp3" type="audio/mpeg" length="12198555" />
+      <a10:updated>2024-06-17T10:58:10Z</a10:updated>
+      <itunes:duration>762</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الطمأنينة في الصلاة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_16</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>العناية بطهارة القلب</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:09 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_16.mp3" type="audio/mpeg" length="9673246" />
+      <a10:updated>2024-06-17T10:58:09Z</a10:updated>
+      <itunes:duration>605</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>العناية بطهارة القلب</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_17</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>المرأة والسفور</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:55 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_17.mp3" type="audio/mpeg" length="19654111" />
+      <a10:updated>2024-06-17T10:58:55Z</a10:updated>
+      <itunes:duration>1228</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>المرأة والسفور</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_18</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>وجوب الاستقامة</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:09 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_18.mp3" type="audio/mpeg" length="10551796" />
+      <a10:updated>2024-06-17T10:58:09Z</a10:updated>
+      <itunes:duration>659</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>وجوب الاستقامة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_19</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>تحريم الغش والخيانة</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:10 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_19.mp3" type="audio/mpeg" length="12445151" />
+      <a10:updated>2024-06-17T10:58:10Z</a10:updated>
+      <itunes:duration>778</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>تحريم الغش والخيانة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_20</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>تفسير سورة العصر</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:09 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_20.mp3" type="audio/mpeg" length="8811832" />
+      <a10:updated>2024-06-17T10:58:09Z</a10:updated>
+      <itunes:duration>551</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>تفسير سورة العصر</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_21</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>حق الله على عباده</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:23 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_21.mp3" type="audio/mpeg" length="8884975" />
+      <a10:updated>2024-06-17T10:58:23Z</a10:updated>
+      <itunes:duration>555</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>حق الله على عباده</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_22</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>حق المسلم على أخيه المسلم</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:10 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_22.mp3" type="audio/mpeg" length="11341739" />
+      <a10:updated>2024-06-17T10:58:10Z</a10:updated>
+      <itunes:duration>709</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>حق المسلم على أخيه المسلم</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_23</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>حقيقة التقوى</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:24 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_23.mp3" type="audio/mpeg" length="8433997" />
+      <a10:updated>2024-06-17T10:58:24Z</a10:updated>
+      <itunes:duration>527</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>حقيقة التقوى</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_24</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>دور الشباب</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:29 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_24.mp3" type="audio/mpeg" length="11378101" />
+      <a10:updated>2024-06-17T10:58:29Z</a10:updated>
+      <itunes:duration>711</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>دور الشباب</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_25</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>فضل الخشية من الله</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:20 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_25.mp3" type="audio/mpeg" length="10513344" />
+      <a10:updated>2024-06-17T10:58:20Z</a10:updated>
+      <itunes:duration>657</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>فضل الخشية من الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_26</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>صفة بعثة النبي صلى الله عليه وسلم</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:06 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_26.mp3" type="audio/mpeg" length="28890173" />
+      <a10:updated>2024-06-17T10:59:06Z</a10:updated>
+      <itunes:duration>1806</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>صفة بعثة النبي صلى الله عليه وسلم</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_27</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>وجوب الصدق والنصح في المعاملة</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:35:25 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/ahadeth_eza3a_27.mp3" type="audio/mpeg" length="7718033" />
+      <a10:updated>2024-06-17T10:35:25Z</a10:updated>
+      <itunes:duration>482</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>وجوب الصدق والنصح في المعاملة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">أحاديث من الإذاعة - ahadeth_eza3a_28</guid>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+      <title>وجوب النصيحة</title>
+      <description>• سلسلة : أحاديث من الإذاعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:09 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/ahadeth_eza3a/ahadeth_eza3a_28.mp3" type="audio/mpeg" length="9164590" />
+      <a10:updated>2024-06-17T10:58:09Z</a10:updated>
+      <itunes:duration>573</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>وجوب النصيحة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/20/احاديث-من-الاذاعة</link>
+    </item>
+  </channel>
+</rss>

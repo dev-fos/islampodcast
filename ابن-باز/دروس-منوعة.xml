@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>دروس منوعة | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    <description>سلسلة «دروس منوعة» ضمن «دروس و محاضرات» من دروس الشيخ عبد العزيز بن باز رحمه الله.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:46:16 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>دروس منوعة | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>دروس منوعة | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - ramadan_maghfera</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>رمضان شهر المغفرة</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:27 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/magmo3a_ramadanya/ramadan_maghfera.mp3" type="audio/mpeg" length="4155574" />
+      <a10:updated>2024-06-17T10:59:27Z</a10:updated>
+      <itunes:duration>260</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>رمضان شهر المغفرة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - swa3eq_mursala</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>الصواعق المرسلة لابن القيم</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:13 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/swa3eq_mursala.mp3" type="audio/mpeg" length="7060731" />
+      <a10:updated>2024-06-17T10:59:13Z</a10:updated>
+      <itunes:duration>441</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الصواعق المرسلة لابن القيم</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - tafseer_part</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>أجزاء من تفسير ابن كثير قراءة خالد الشريمي</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:01:59 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/tafseer_part.mp3" type="audio/mpeg" length="89458327" />
+      <a10:updated>2024-06-17T11:01:59Z</a10:updated>
+      <itunes:duration>3727</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>أجزاء من تفسير ابن كثير قراءة خالد الشريمي</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - esteqama_qasem</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>كتاب الاستقامة لابن تيمية قراءة الشيخ عبدالعزيز بن قاسم</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:50 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/esteqama_qasem.mp3" type="audio/mpeg" length="12628533" />
+      <a10:updated>2024-06-17T10:58:50Z</a10:updated>
+      <itunes:duration>729</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>كتاب الاستقامة لابن تيمية قراءة الشيخ عبدالعزيز بن قاسم</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - dar_sa3ada01</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>مفتاح دار السعادة لابن القيم 1</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:36 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/dar_sa3ada01.mp3" type="audio/mpeg" length="12589161" />
+      <a10:updated>2024-06-17T10:58:36Z</a10:updated>
+      <itunes:duration>787</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>مفتاح دار السعادة لابن القيم 1</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - dar_sa3ada02</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>مفتاح دار السعادة لابن القيم 2</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:01 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/dar_sa3ada02.mp3" type="audio/mpeg" length="19791765" />
+      <a10:updated>2024-06-17T10:59:01Z</a10:updated>
+      <itunes:duration>1237</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>مفتاح دار السعادة لابن القيم 2</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - ketab_tawheed</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>كتاب التوحيد</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:02:28 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/ketab_tawheed.mp3" type="audio/mpeg" length="101679168" />
+      <a10:updated>2024-06-17T11:02:28Z</a10:updated>
+      <itunes:duration>4237</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>كتاب التوحيد</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - fadl_islam01</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>كتاب فضل الإسلام 1</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:56 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/fadl_islam01.mp3" type="audio/mpeg" length="7100795" />
+      <a10:updated>2024-06-17T10:58:56Z</a10:updated>
+      <itunes:duration>410</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>كتاب فضل الإسلام 1</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - fadl_islam02</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>كتاب فضل الإسلام 2</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:46 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/fadl_islam02.mp3" type="audio/mpeg" length="12034481" />
+      <a10:updated>2024-06-17T10:58:46Z</a10:updated>
+      <itunes:duration>752</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>كتاب فضل الإسلام 2</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - eqteda2_serat01</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>اقتضاء الصراط المستقيم 1</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:58:59 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/eqteda2_serat01.mp3" type="audio/mpeg" length="15386036" />
+      <a10:updated>2024-06-17T10:58:59Z</a10:updated>
+      <itunes:duration>962</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>اقتضاء الصراط المستقيم 1</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - eqteda2_serat02</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>اقتضاء الصراط المستقيم 2</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:01:44 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/eqteda2_serat02.mp3" type="audio/mpeg" length="96156439" />
+      <a10:updated>2024-06-17T11:01:44Z</a10:updated>
+      <itunes:duration>4007</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>اقتضاء الصراط المستقيم 2</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - blogh_maram_zahrany01</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>شرح بلوغ المرام بمكة قراءة الشيخ ناصر الزهراني 1</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:01:01 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/blogh_maram_zahrany01.mp3" type="audio/mpeg" length="68320318" />
+      <a10:updated>2024-06-17T11:01:01Z</a10:updated>
+      <itunes:duration>4270</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>شرح بلوغ المرام بمكة قراءة الشيخ ناصر الزهراني 1</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - tafseer_fatiha</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>تفسير سورة الفاتحة مع الأسئلة</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:15 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/dros_munawa3a/tafseer_fatiha.mp3" type="audio/mpeg" length="14844345" />
+      <a10:updated>2024-06-17T10:59:15Z</a10:updated>
+      <itunes:duration>3711</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>تفسير سورة الفاتحة مع الأسئلة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - الجواب الصريح عن أسئلة التراويح</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>الجواب الصريح عن صلاة التراويح</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:01:44 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/mo7adrat_phone/%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D8%B1%D9%8A%D8%AD%20%D8%B9%D9%86%20%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD.mp3" type="audio/mpeg" length="75897850" />
+      <a10:updated>2024-06-17T11:01:44Z</a10:updated>
+      <itunes:duration>4744</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الجواب الصريح عن صلاة التراويح</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - استقبال شهر رمضان</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>استقبال شهر رمضان</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:25:24 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84%20%D8%B4%D9%87%D8%B1%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86.mp3" type="audio/mpeg" length="12822794" />
+      <a10:updated>2024-06-17T12:25:24Z</a10:updated>
+      <itunes:duration>801</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>استقبال شهر رمضان</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - الصيام جنة</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>الصيام جنة</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:26:48 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85%20%D8%AC%D9%86%D8%A9.mp3" type="audio/mpeg" length="35377961" />
+      <a10:updated>2024-06-17T12:26:48Z</a10:updated>
+      <itunes:duration>2211</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الصيام جنة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - سلوك الصائم</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>سلوك الصائم</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:26:43 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/%D8%B3%D9%84%D9%88%D9%83%20%D8%A7%D9%84%D8%B5%D8%A7%D8%A6%D9%85.mp3" type="audio/mpeg" length="9998226" />
+      <a10:updated>2024-06-17T12:26:43Z</a10:updated>
+      <itunes:duration>625</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>سلوك الصائم</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - فضل شهر رمضان</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>فضل شهر رمضان</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:27:08 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/%D9%81%D8%B6%D9%84%20%D8%B4%D9%87%D8%B1%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86.mp3" type="audio/mpeg" length="9101703" />
+      <a10:updated>2024-06-17T12:27:08Z</a10:updated>
+      <itunes:duration>569</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>فضل شهر رمضان</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - شهر العبادات والطاعة</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>شهر العبادات والطاعة</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:27:07 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/%D8%B4%D9%87%D8%B1%20%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B7%D8%A7%D8%B9%D8%A9.mp3" type="audio/mpeg" length="13621932" />
+      <a10:updated>2024-06-17T12:27:07Z</a10:updated>
+      <itunes:duration>1022</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>شهر العبادات والطاعة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">دروس منوعة - فضل صلاة التراويح</guid>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+      <title>فضل صلاة التراويح</title>
+      <description>• سلسلة : دروس منوعة
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 12:27:25 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/%D9%81%D8%B6%D9%84%20%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD.mp3" type="audio/mpeg" length="9658843" />
+      <a10:updated>2024-06-17T12:27:25Z</a10:updated>
+      <itunes:duration>604</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>فضل صلاة التراويح</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/43/دروس-منوعة</link>
+    </item>
+  </channel>
+</rss>

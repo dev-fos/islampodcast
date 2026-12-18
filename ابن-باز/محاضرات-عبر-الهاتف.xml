@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>محاضرات عبر الهاتف | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+    <description>سلسلة «محاضرات عبر الهاتف» ضمن «دروس و محاضرات» من دروس الشيخ عبد العزيز بن باز رحمه الله.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:46:14 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>محاضرات عبر الهاتف | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>محاضرات عبر الهاتف | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">محاضرات عبر الهاتف - mo7adrat_phone01</guid>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+      <title>أحكام الحج</title>
+      <description>• سلسلة : محاضرات عبر الهاتف
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:13 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/mo7adrat_phone/mo7adrat_phone01.mp3" type="audio/mpeg" length="24774618" />
+      <a10:updated>2024-06-17T10:59:13Z</a10:updated>
+      <itunes:duration>1548</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>أحكام الحج</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">محاضرات عبر الهاتف - mo7adrat_phone02</guid>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+      <title>أحكام النكاح</title>
+      <description>• سلسلة : محاضرات عبر الهاتف
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:13 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/mo7adrat_phone/mo7adrat_phone02.mp3" type="audio/mpeg" length="15073080" />
+      <a10:updated>2024-06-17T10:59:13Z</a10:updated>
+      <itunes:duration>942</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>أحكام النكاح</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">محاضرات عبر الهاتف - mo7adrat_phone03</guid>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+      <title>فوائد الذكر</title>
+      <description>• سلسلة : محاضرات عبر الهاتف
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 10:59:14 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/mo7adrat_phone/mo7adrat_phone03.mp3" type="audio/mpeg" length="30834513" />
+      <a10:updated>2024-06-17T10:59:14Z</a10:updated>
+      <itunes:duration>1927</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>فوائد الذكر</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">محاضرات عبر الهاتف - mo7adrat_phone04</guid>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+      <title>نصيحة</title>
+      <description>• سلسلة : محاضرات عبر الهاتف
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:00:08 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/dros&amp;mohadrat/mo7adrat_phone/mo7adrat_phone04.mp3" type="audio/mpeg" length="25969426" />
+      <a10:updated>2024-06-17T11:00:08Z</a10:updated>
+      <itunes:duration>1623</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>نصيحة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/56/محاضرات-عبر-الهاتف</link>
+    </item>
+  </channel>
+</rss>

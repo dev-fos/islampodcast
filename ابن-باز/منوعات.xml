@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>منوعات | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    <description>سلسلة «منوعات» ضمن «شروح الكتب» من دروس الشيخ عبد العزيز بن باز رحمه الله.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:46:06 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>منوعات | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>منوعات | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">منوعات - أخطاء المرضى في الصلاة الشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>أخطاء المرضى في الصلاة الشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:06 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1%20%D8%A7%D9%84%D9%85%D8%B1%D8%B6%D9%89%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="2658638" />
+      <a10:updated>2024-06-17T11:39:06Z</a10:updated>
+      <itunes:duration>166</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>أخطاء المرضى في الصلاة الشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - أقاربي يختلطون ببعض فما قولكم ؟ الشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>أقاربي يختلطون ببعض فما قولكم؟ الشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:04 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%A3%D9%82%D8%A7%D8%B1%D8%A8%D9%8A%20%D9%8A%D8%AE%D8%AA%D9%84%D8%B7%D9%88%D9%86%20%D8%A8%D8%A8%D8%B9%D8%B6%20%D9%81%D9%85%D8%A7%20%D9%82%D9%88%D9%84%D9%83%D9%85%20%D8%9F%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="2050925" />
+      <a10:updated>2024-06-17T11:39:04Z</a10:updated>
+      <itunes:duration>128</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>أقاربي يختلطون ببعض فما قولكم؟ الشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - الهم للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>الهم للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:38:51 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%A7%D9%84%D9%87%D9%85%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="1175719" />
+      <a10:updated>2024-06-17T11:38:51Z</a10:updated>
+      <itunes:duration>73</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>الهم للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - لقاء مع عالم الأمة الشيخ عبدالعزيز بن باز رحمه الله أجرى الحوار عوض القرني_0</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>لقاء مع عالم الأمة الشيخ عبدالعزيز بن باز رحمه الله أجرى الحوار عوض القرني</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:21 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D9%84%D9%82%D8%A7%D8%A1%20%D9%85%D8%B9%20%D8%B9%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D9%85%D8%A9%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87%20%D8%A3%D8%AC%D8%B1%D9%89%20%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1%20%D8%B9%D9%88%D8%B6%20%D8%A7%D9%84%D9%82%D8%B1%D9%86%D9%8A_0.MP3" type="audio/mpeg" length="43696410" />
+      <a10:updated>2024-06-17T11:40:21Z</a10:updated>
+      <itunes:duration>2731</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>لقاء مع عالم الأمة الشيخ عبدالعزيز بن باز رحمه الله أجرى الحوار عوض القرني</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - تلاوات متفرقة نادرة للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>تلاوات متفرقة نادرة للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:30 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%AA%D9%84%D8%A7%D9%88%D8%A7%D8%AA%20%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A9%20%D9%86%D8%A7%D8%AF%D8%B1%D8%A9%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="27311959" />
+      <a10:updated>2024-06-17T11:40:30Z</a10:updated>
+      <itunes:duration>1707</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>تلاوات متفرقة نادرة للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - مجاهدة النفس للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>مجاهدة النفس للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:11 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D9%85%D8%AC%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%86%D9%81%D8%B3%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="1761280" />
+      <a10:updated>2024-06-17T11:39:11Z</a10:updated>
+      <itunes:duration>110</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>مجاهدة النفس للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - مسائل مهمة تتعلق بالإيمان للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>مسائل مهمة تتعلق بالإيمان للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:25 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D9%85%D8%B3%D8%A7%D8%A6%D9%84%20%D9%85%D9%87%D9%85%D8%A9%20%D8%AA%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D8%A7%D9%86%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="4328385" />
+      <a10:updated>2024-06-17T11:39:25Z</a10:updated>
+      <itunes:duration>270</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>مسائل مهمة تتعلق بالإيمان للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - طهارة القلب وصلاحه للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>طهارة القلب وصلاحه للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:08 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%B7%D9%87%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D8%A8%20%D9%88%D8%B5%D9%84%D8%A7%D8%AD%D9%87%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="1652192" />
+      <a10:updated>2024-06-17T11:39:08Z</a10:updated>
+      <itunes:duration>103</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>طهارة القلب وصلاحه للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - صفة الوضوء والصلاة والأذكار بعد الصلاة للشيخ عبدالعزيز بن باز رحمه الله_0</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>صفة الوضوء والصلاة والأذكار بعد الصلاة للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:46 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%B5%D9%81%D8%A9%20%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1%20%D9%88%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D9%88%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A8%D8%B9%D8%AF%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87_0.MP3" type="audio/mpeg" length="24085974" />
+      <a10:updated>2024-06-17T11:40:46Z</a10:updated>
+      <itunes:duration>3011</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>صفة الوضوء والصلاة والأذكار بعد الصلاة للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - حكم دعاء ختم القرآن في آخر ليالي رمضان في المساجد للشيخ ابن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>حكم دعاء ختم القرآن في آخر ليالي رمضان</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:38:57 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%AD%D9%83%D9%85%20%D8%AF%D8%B9%D8%A7%D8%A1%20%D8%AE%D8%AA%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D9%81%D9%8A%20%D8%A2%D8%AE%D8%B1%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%AC%D8%AF%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%A7%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="850129" />
+      <a10:updated>2024-06-17T11:38:57Z</a10:updated>
+      <itunes:duration>53</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>حكم دعاء ختم القرآن في آخر ليالي رمضان</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - حكم دعاء ختم القرآن ومحل الختم للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>حكم دعاء ختم القرآن ومحل الختم للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:02 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%AD%D9%83%D9%85%20%D8%AF%D8%B9%D8%A7%D8%A1%20%D8%AE%D8%AA%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D9%88%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D8%AE%D8%AA%D9%85%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="1166106" />
+      <a10:updated>2024-06-17T11:39:02Z</a10:updated>
+      <itunes:duration>73</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>حكم دعاء ختم القرآن ومحل الختم للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - عاقبة الاستقامة للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>عاقبة الاستقامة للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:12 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%B9%D8%A7%D9%82%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%85%D8%A9%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="2183418" />
+      <a10:updated>2024-06-17T11:39:12Z</a10:updated>
+      <itunes:duration>136</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>عاقبة الاستقامة للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - عبرات وعبارات عن حياة ووفاة الشيخ عبدالعزيز بن باز</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>عبرات وعبارات عن حياة ووفاة الشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:42:32 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D8%B9%D8%A8%D8%B1%D8%A7%D8%AA%20%D9%88%D8%B9%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B9%D9%86%20%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%88%D9%88%D9%81%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2.MP3" type="audio/mpeg" length="46371558" />
+      <a10:updated>2024-06-17T11:42:32Z</a10:updated>
+      <itunes:duration>5796</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>عبرات وعبارات عن حياة ووفاة الشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - مانصيحتكم للأباء حول التربية على الصلاة للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>ما نصيحتكم للآباء حول التربية على الصلاة للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:10 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D9%85%D8%A7%D9%86%D8%B5%D9%8A%D8%AD%D8%AA%D9%83%D9%85%20%D9%84%D9%84%D8%A3%D8%A8%D8%A7%D8%A1%20%D8%AD%D9%88%D9%84%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="2478915" />
+      <a10:updated>2024-06-17T11:39:10Z</a10:updated>
+      <itunes:duration>155</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>ما نصيحتكم للآباء حول التربية على الصلاة للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - وجوب التفقه في الدين للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>وجوب التفقه في الدين للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:19 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D9%88%D8%AC%D9%88%D8%A8%20%D8%A7%D9%84%D8%AA%D9%81%D9%82%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="3457776" />
+      <a10:updated>2024-06-17T11:39:19Z</a10:updated>
+      <itunes:duration>216</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>وجوب التفقه في الدين للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">منوعات - هل الجن يؤذون الإنس وما الوقاية ؟ للشيخ عبدالعزيز بن باز رحمه الله</guid>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+      <title>هل الجن يؤذون الإنس وما الوقاية ؟ للشيخ عبدالعزيز بن باز رحمه الله</title>
+      <description>• سلسلة : منوعات
+
+• الشيخ / عبد العزيز بن باز
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:39:20 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/monaoat/%D9%87%D9%84%20%D8%A7%D9%84%D8%AC%D9%86%20%D9%8A%D8%A4%D8%B0%D9%88%D9%86%20%D8%A7%D9%84%D8%A5%D9%86%D8%B3%20%D9%88%D9%85%D8%A7%20%D8%A7%D9%84%D9%88%D9%82%D8%A7%D9%8A%D8%A9%20%D8%9F%20%D9%84%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D8%A8%D8%A7%D8%B2%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.mp3" type="audio/mpeg" length="3721508" />
+      <a10:updated>2024-06-17T11:39:20Z</a10:updated>
+      <itunes:duration>233</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>هل الجن يؤذون الإنس وما الوقاية ؟ للشيخ عبدالعزيز بن باز رحمه الله</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/106/منوعات</link>
+    </item>
+  </channel>
+</rss>

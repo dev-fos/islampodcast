@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>موطأ الإمام مالك | الشيخ - ابن باز</title>
+    <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    <description>شرح وتعليق على كتاب «موطأ الإمام مالك» للمؤلف مالك بن أنس، يتناوله الشيخ عبد العزيز بن باز رحمه الله بالبيان والتفصيل.
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 18:45:58 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>موطأ الإمام مالك | الشيخ - ابن باز</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/binbaz.jpg</url>
+      <title>موطأ الإمام مالك | الشيخ - ابن باز</title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik01</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>01 من حديث: (أليس قد علمت: أن جبريل نزل فصلى فصلى رسول الله صلى الله عليه وسلم)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:45:09 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik01.mp3" type="audio/mpeg" length="88321494" />
+      <a10:updated>2024-06-17T11:45:09Z</a10:updated>
+      <itunes:duration>6624</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 من حديث: (أليس قد علمت: أن جبريل نزل فصلى فصلى رسول الله صلى الله عليه وسلم)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik 02</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>02 من حديث: (أن رسول الله صلى الله عليه وسلم ذهب لحاجته في غزوة تبوك)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:44:03 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik%2002.mp3" type="audio/mpeg" length="95079379" />
+      <a10:updated>2024-06-17T11:44:03Z</a10:updated>
+      <itunes:duration>5942</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 من حديث: (أن رسول الله صلى الله عليه وسلم ذهب لحاجته في غزوة تبوك)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik 03</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>03 من حديث: (لا تَعْجَلْنَ حَتَّى تَرَيْنَ الْقَصَّةَ الْبَيْضَاءَ)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:45:10 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik%2003.mp3" type="audio/mpeg" length="79001743" />
+      <a10:updated>2024-06-17T11:45:10Z</a10:updated>
+      <itunes:duration>4938</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 من حديث: (لا تَعْجَلْنَ حَتَّى تَرَيْنَ الْقَصَّةَ الْبَيْضَاءَ)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik 04</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>04 من حديث: (نهى عن لبس القسي)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:46:02 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik%2004.mp3" type="audio/mpeg" length="85483872" />
+      <a10:updated>2024-06-17T11:46:02Z</a10:updated>
+      <itunes:duration>5343</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 من حديث: (نهى عن لبس القسي)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik 05</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>05 من حديث: (هو صدقة لله فضعه حيث شئت)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:45:31 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik%2005.mp3" type="audio/mpeg" length="95513639" />
+      <a10:updated>2024-06-17T11:45:31Z</a10:updated>
+      <itunes:duration>5970</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 من حديث: (هو صدقة لله فضعه حيث شئت)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik 06</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>06 من حديث: (أنه بلغه أن رسول الله صلى الله عليه وسلم سمع امرأة من الليل تصلي، فقال: من هذه؟)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:43:58 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik%2006.mp3" type="audio/mpeg" length="85179598" />
+      <a10:updated>2024-06-17T11:43:58Z</a10:updated>
+      <itunes:duration>5324</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 من حديث: (أنه بلغه أن رسول الله صلى الله عليه وسلم سمع امرأة من الليل تصلي، فقال: من هذه؟)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik 07</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>07 من حديث: (ما رأيت رسول الله صلى الله عليه وسلم صلى في سبحته قاعدا قط)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:42:50 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik%2007.mp3" type="audio/mpeg" length="88382419" />
+      <a10:updated>2024-06-17T11:42:50Z</a10:updated>
+      <itunes:duration>5524</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 من حديث: (ما رأيت رسول الله صلى الله عليه وسلم صلى في سبحته قاعدا قط)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - mowata2_malik 08</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>08 من حديث: (إذا أراد أحدكم الغائط فليبدأ به قبل الصلاة)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:44:25 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/mowata2_malik%2008.mp3" type="audio/mpeg" length="85399026" />
+      <a10:updated>2024-06-17T11:44:25Z</a10:updated>
+      <itunes:duration>5337</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 من حديث: (إذا أراد أحدكم الغائط فليبدأ به قبل الصلاة)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-صلاة-الخوف-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>09 من حديث: (أن طائفة صفت معه، وطائفة وجاه العدو، فصلى بالطائفة التي معه ركعة، ثم ثبت)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:47 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AE%D9%88%D9%81-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="3213023" />
+      <a10:updated>2024-06-17T11:40:47Z</a10:updated>
+      <itunes:duration>241</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 من حديث: (أن طائفة صفت معه، وطائفة وجاه العدو، فصلى بالطائفة التي معه ركعة، ثم ثبت)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-صلاة-الكسوف-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>10 من حديث: (إن الشمس والقمر آيتان من آيات الله عز وجل، لا تنخسفان لموت أحد ولا لحياته)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:41:08 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%83%D8%B3%D9%88%D9%81-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="5591861" />
+      <a10:updated>2024-06-17T11:41:08Z</a10:updated>
+      <itunes:duration>1198</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 من حديث: (إن الشمس والقمر آيتان من آيات الله عز وجل، لا تنخسفان لموت أحد ولا لحياته)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-صلاة-الإستسقة-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>11 من حديث: (خرج رسول الله صلى الله عليه وسلم إلى المصلى فاستسقى وحول رداءه حين استقبل القبلة)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:55 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%AA%D8%B3%D9%82%D8%A9-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="4491585" />
+      <a10:updated>2024-06-17T11:40:55Z</a10:updated>
+      <itunes:duration>749</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 من حديث: (خرج رسول الله صلى الله عليه وسلم إلى المصلى فاستسقى وحول رداءه حين استقبل القبلة)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-القرآن-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>12 من حديث: (لا يمس القرآن إلا طاهر)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:34 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%93%D9%86-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="1548056" />
+      <a10:updated>2024-06-17T11:40:34Z</a10:updated>
+      <itunes:duration>122</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 من حديث: (لا يمس القرآن إلا طاهر)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-القرآن-باب-سجود-القرآن-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>13 من حديث: (أن أبا هريرة قرأ لهم {إِذَا السَّمَاءُ اِنشَقَّتْ} فسجد فيها)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:55 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%93%D9%86-%D8%A8%D8%A7%D8%A8-%D8%B3%D8%AC%D9%88%D8%AF-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%93%D9%86-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="4878266" />
+      <a10:updated>2024-06-17T11:40:55Z</a10:updated>
+      <itunes:duration>244</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 من حديث: (أن أبا هريرة قرأ لهم {إِذَا السَّمَاءُ اِنشَقَّتْ} فسجد فيها)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-القرآن-باب-ما-جاءفي-الدعاء-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>14 من حديث: (لكل نبي دعوة يدعو بها، فأريد أن أختبئ دعوتي، شفاعة لأمتي في الآخرة)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:41:29 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%93%D9%86-%D8%A8%D8%A7%D8%A8-%D9%85%D8%A7-%D8%AC%D8%A7%D8%A1%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="10259731" />
+      <a10:updated>2024-06-17T11:41:29Z</a10:updated>
+      <itunes:duration>2052</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>14 من حديث: (لكل نبي دعوة يدعو بها، فأريد أن أختبئ دعوتي، شفاعة لأمتي في الآخرة)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-الجنائز-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>15 من حديث: (عن سعيد بن أبي سعيد المقبري، عن أبيه؛ أنه سأل أبا هريرة، كيف يصلى على الجنازة؟)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:41 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D9%8A%D9%94%D8%B2-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="6959404" />
+      <a10:updated>2024-06-17T11:40:41Z</a10:updated>
+      <itunes:duration>418</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>15 من حديث: (عن سعيد بن أبي سعيد المقبري، عن أبيه؛ أنه سأل أبا هريرة، كيف يصلى على الجنازة؟)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-الزكاة-_-ديث00599-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>16 باب صدقة الخلطاء</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:30 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9-_-%D8%AF%D9%8A%D8%AB00599-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="2737476" />
+      <a10:updated>2024-06-17T11:40:30Z</a10:updated>
+      <itunes:duration>132</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>16 باب صدقة الخلطاء</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-الزكاة-_-ديث00601-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>17 العمل في صدقة عامين إذا اجتمعا</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:46 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9-_-%D8%AF%D9%8A%D8%AB00601-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="6245807" />
+      <a10:updated>2024-06-17T11:40:46Z</a10:updated>
+      <itunes:duration>407</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 العمل في صدقة عامين إذا اجتمعا</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-الزكاة-_-ديث00609-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>18 من حديث: (فيما سقت السماء والعيون والبعل العشر، وما سقي بالنضح نصف العشر..)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:46 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9-_-%D8%AF%D9%8A%D8%AB00609-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="5175413" />
+      <a10:updated>2024-06-17T11:40:46Z</a10:updated>
+      <itunes:duration>370</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>18 من حديث: (فيما سقت السماء والعيون والبعل العشر، وما سقي بالنضح نصف العشر..)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-الزكاة-_-ديث00621-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>19 باب عشور أهل الذمة</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:49 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9-_-%D8%AF%D9%8A%D8%AB00621-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="6900029" />
+      <a10:updated>2024-06-17T11:40:49Z</a10:updated>
+      <itunes:duration>591</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>19 باب عشور أهل الذمة</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-الصيام-_-ديث00633-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>20 من حديث: (لا تصوموا حتى تروا الهلال، ولا تفطروا حتى تروه)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:45 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85-_-%D8%AF%D9%8A%D8%AB00633-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="5978153" />
+      <a10:updated>2024-06-17T11:40:45Z</a10:updated>
+      <itunes:duration>485</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>20 من حديث: (لا تصوموا حتى تروا الهلال، ولا تفطروا حتى تروه)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">موطأ الإمام مالك - شر_-الموطا-كتاب-الصيام-_-ديث00645-للشيخ-عبد-العزيز-بن-باز-downloade.co</guid>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+      <title>21 من حديث: (والله إني لأتقاكم لله، وأعلمكم بحدوده)</title>
+      <description>• كتاب : موطأ الإمام مالك
+
+• المؤلف : مالك بن أنس
+
+• تعليق : الشيخ / عبد العزيز بن باز
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/1699
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 17 Jun 2024 11:40:43 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/binbaz.org.sa/sawtyaat/shroh_alkotob/mowata2_malik/%D8%B4%D8%B1_-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A7-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85-_-%D8%AF%D9%8A%D8%AB00645-%D9%84%D9%84%D8%B4%D9%8A%D8%AE-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2-downloade.co.mp3" type="audio/mpeg" length="4289206" />
+      <a10:updated>2024-06-17T11:40:43Z</a10:updated>
+      <itunes:duration>536</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>21 من حديث: (والله إني لأتقاكم لله، وأعلمكم بحدوده)</itunes:title>
+      <link>https://binbaz.org.sa/audios/series/69/موطا-الامام-مالك</link>
+    </item>
+  </channel>
+</rss>
