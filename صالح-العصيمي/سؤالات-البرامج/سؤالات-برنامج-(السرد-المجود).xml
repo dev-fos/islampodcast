@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>سؤالات برنامج (السرد المجود) | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/programsquestions/60479b2e-b507-44f1-82e5-80e9e5f34c58/1</link>
+    <description>سلسلة «سؤالات برنامج (السرد المجود)» ضمن «سؤالات البرامج» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:46:20 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>سؤالات برنامج (السرد المجود) | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>سؤالات برنامج (السرد المجود) | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/programsquestions/60479b2e-b507-44f1-82e5-80e9e5f34c58/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">سؤالات برنامج (السرد المجود) - AlSoa'alatLibnMajah</guid>
+      <link>https://j-eman.net/sounds/programsquestions/60479b2e-b507-44f1-82e5-80e9e5f34c58/1</link>
+      <title>1- سؤالات سنن ابن ماجه: أجيب عنها بتاريخ 17-9- 1434 بالمسجد النبوي</title>
+      <description>• سلسلة : سؤالات برنامج (السرد المجود)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 12:21:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Alswa'alat/SoalatAlsrdAlmojod/AlSoa'alatLibnMajah.mp3" type="audio/mpeg" length="10320982" />
+      <a10:updated>2019-02-01T12:21:57Z</a10:updated>
+      <itunes:duration>2580</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>1- سؤالات سنن ابن ماجه: أجيب عنها بتاريخ 17-9- 1434 بالمسجد النبوي</itunes:title>
+      <link>https://j-eman.net/sounds/programsquestions/60479b2e-b507-44f1-82e5-80e9e5f34c58/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سؤالات برنامج (السرد المجود) - 031</guid>
+      <link>https://j-eman.net/sounds/programsquestions/60479b2e-b507-44f1-82e5-80e9e5f34c58/1</link>
+      <title>2- سؤالات صحيح البخاري أجيب عنها بتاريخ 15-9- 1440 بالمسجد النبوي</title>
+      <description>• سلسلة : سؤالات برنامج (السرد المجود)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 21 May 2019 07:54:28 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/SardAlMojawwad/07SardAlMojawwad1440/07SahehBukhare/031.mp3" type="audio/mpeg" length="7785038" />
+      <a10:updated>2019-05-21T07:54:28Z</a10:updated>
+      <itunes:duration>1298</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>2- سؤالات صحيح البخاري أجيب عنها بتاريخ 15-9- 1440 بالمسجد النبوي</itunes:title>
+      <link>https://j-eman.net/sounds/programsquestions/60479b2e-b507-44f1-82e5-80e9e5f34c58/1</link>
+    </item>
+  </channel>
+</rss>

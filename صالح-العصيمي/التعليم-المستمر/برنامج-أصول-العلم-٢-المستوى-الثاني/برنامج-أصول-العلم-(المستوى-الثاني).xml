@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>برنامج أصول العلم (المستوى الثاني) | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    <description>سلسلة «برنامج أصول العلم (المستوى الثاني)» ضمن «برنامج أصول العلم-٢- المستوى الثاني» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:47:04 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>برنامج أصول العلم (المستوى الثاني) | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>برنامج أصول العلم (المستوى الثاني) | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 01BuhjatAttalab</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>01 بهجة الطلب في آداب الطلب لصالح بن عبد الله العصيمي-ليلة الخميس-05-01-1438</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:11:05 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/01BuhjatAttalab/01BuhjatAttalab.mp3" type="audio/mpeg" length="40923136" />
+      <a10:updated>2019-02-05T13:11:05Z</a10:updated>
+      <itunes:duration>6821</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 بهجة الطلب في آداب الطلب لصالح بن عبد الله العصيمي-ليلة الخميس-05-01-1438</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - AlAdabAlAshrah</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>02 الآداب العشرة لصالح بن عبد الله العصيمي-ليلة الخميس-12-01-1438</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:11:02 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/02AlAdabAlAshrah/AlAdabAlAshrah.mp3" type="audio/mpeg" length="23107500" />
+      <a10:updated>2019-02-05T13:11:02Z</a10:updated>
+      <itunes:duration>5777</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 الآداب العشرة لصالح بن عبد الله العصيمي-ليلة الخميس-12-01-1438</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 01OrwatAlWthqa</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-12-01-1438 (المجلس الأول)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:11:14 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/03OrwatAlWthqa/01OrwatAlWthqa.mp3" type="audio/mpeg" length="8763141" />
+      <a10:updated>2019-02-05T13:11:14Z</a10:updated>
+      <itunes:duration>2191</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-12-01-1438 (المجلس الأول)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 02OrwatAlWthqa</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-19-01-1438 (المجلس الثاني)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:11:28 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/03OrwatAlWthqa/02OrwatAlWthqa.mp3" type="audio/mpeg" length="28658521" />
+      <a10:updated>2019-02-05T13:11:28Z</a10:updated>
+      <itunes:duration>7165</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-19-01-1438 (المجلس الثاني)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 03OrwatAlWthqa</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-26-01-1438 (المجلس الثالث)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:11:36 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/03OrwatAlWthqa/03OrwatAlWthqa.mp3" type="audio/mpeg" length="26590459" />
+      <a10:updated>2019-02-05T13:11:36Z</a10:updated>
+      <itunes:duration>6648</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-26-01-1438 (المجلس الثالث)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 04OrwatAlWthqa</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-03-02-1438 (المجلس الرابع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:11:49 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/03OrwatAlWthqa/04OrwatAlWthqa.mp3" type="audio/mpeg" length="24042893" />
+      <a10:updated>2019-02-05T13:11:49Z</a10:updated>
+      <itunes:duration>6011</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 العروة الوثقى لصالح بن عبد الله العصيمي-ليلة الخميس-03-02-1438 (المجلس الرابع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 01Waraqat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-24-02-1438 (المجلس الأول)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:12:14 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/04Waraqat/01Waraqat.mp3" type="audio/mpeg" length="26601012" />
+      <a10:updated>2019-02-05T13:12:14Z</a10:updated>
+      <itunes:duration>6650</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-24-02-1438 (المجلس الأول)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 02Waraqat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-02-03-1438 (المجلس الثاني)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:12:05 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/04Waraqat/02Waraqat.mp3" type="audio/mpeg" length="18528340" />
+      <a10:updated>2019-02-05T13:12:05Z</a10:updated>
+      <itunes:duration>4632</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-02-03-1438 (المجلس الثاني)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 03Waraqat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-09-03-1438 (المجلس الثالث)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:12:18 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/04Waraqat/03Waraqat.mp3" type="audio/mpeg" length="16020898" />
+      <a10:updated>2019-02-05T13:12:18Z</a10:updated>
+      <itunes:duration>4005</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-09-03-1438 (المجلس الثالث)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 04Waraqat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-16-03-1438 (المجلس الرابع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:12:37 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/04Waraqat/04Waraqat.mp3" type="audio/mpeg" length="24636604" />
+      <a10:updated>2019-02-05T13:12:37Z</a10:updated>
+      <itunes:duration>6159</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-16-03-1438 (المجلس الرابع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 05Waraqat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-26-05-1438 (المجلس الخامس)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:12:33 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/04Waraqat/05Waraqat.mp3" type="audio/mpeg" length="17468395" />
+      <a10:updated>2019-02-05T13:12:33Z</a10:updated>
+      <itunes:duration>4367</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-26-05-1438 (المجلس الخامس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 06Waraqat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-03-06-1438 (المجلس السادس)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:12:48 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/04Waraqat/06Waraqat.mp3" type="audio/mpeg" length="18341930" />
+      <a10:updated>2019-02-05T13:12:48Z</a10:updated>
+      <itunes:duration>4585</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-03-06-1438 (المجلس السادس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 07Waraqat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-17-06-1438 (المجلس السابع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:12:52 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/04Waraqat/07Waraqat.mp3" type="audio/mpeg" length="17590962" />
+      <a10:updated>2019-02-05T13:12:52Z</a10:updated>
+      <itunes:duration>4398</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 الورقات لأبي المعالي الجويني-ليلة الخميس-17-06-1438 (المجلس السابع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - TabsertAlQased</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>05 تبصرة القاصد إلى علم المقاصد لصالح العصيمي-ليلة الخميس-24-06-1438</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:14:09 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/05TabsertAlQased/TabsertAlQased.mp3" type="audio/mpeg" length="21068069" />
+      <a10:updated>2019-02-05T13:14:09Z</a10:updated>
+      <itunes:duration>5267</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 تبصرة القاصد إلى علم المقاصد لصالح العصيمي-ليلة الخميس-24-06-1438</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 01AlGorar</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-16-07-1438 (الأول)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:14:38 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/06AlGorar/01AlGorar.mp3" type="audio/mpeg" length="21921437" />
+      <a10:updated>2019-02-05T13:14:38Z</a10:updated>
+      <itunes:duration>5480</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-16-07-1438 (الأول)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 02AlGorar</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-23-07-1438 (الثاني)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:14:40 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/06AlGorar/02AlGorar.mp3" type="audio/mpeg" length="23856274" />
+      <a10:updated>2019-02-05T13:14:40Z</a10:updated>
+      <itunes:duration>5964</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-23-07-1438 (الثاني)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 03AlGorar</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-30-07-1438 (الثالث)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:14:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/06AlGorar/03AlGorar.mp3" type="audio/mpeg" length="22535837" />
+      <a10:updated>2019-02-05T13:14:57Z</a10:updated>
+      <itunes:duration>5634</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-30-07-1438 (الثالث)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 04AlGorar</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-30-07-1438 (الرابع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:14:59 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/06AlGorar/04AlGorar.mp3" type="audio/mpeg" length="17166420" />
+      <a10:updated>2019-02-05T13:14:59Z</a10:updated>
+      <itunes:duration>4292</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الخميس-30-07-1438 (الرابع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 05AlGorar</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الجمعة-01-08-1438 (الخامس)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:15:12 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/06AlGorar/05AlGorar.mp3" type="audio/mpeg" length="18523429" />
+      <a10:updated>2019-02-05T13:15:12Z</a10:updated>
+      <itunes:duration>4631</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 الغرر من موقوف الأثر لصالح بن عبد الله العصيمي-ليلة الجمعة-01-08-1438 (الخامس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 01QawaedFeqh</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-20-02-1439 (المجلس الأول)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:16:23 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/07QawaedFeqh/01QawaedFeqh.mp3" type="audio/mpeg" length="21561365" />
+      <a10:updated>2019-02-05T13:16:23Z</a10:updated>
+      <itunes:duration>5390</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-20-02-1439 (المجلس الأول)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 02QawaedFeqh</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-27-02-1439 (المجلس الثاني)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:16:20 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/07QawaedFeqh/02QawaedFeqh.mp3" type="audio/mpeg" length="17047197" />
+      <a10:updated>2019-02-05T13:16:20Z</a10:updated>
+      <itunes:duration>4262</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-27-02-1439 (المجلس الثاني)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 03QawaedFeqh</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-12-03-1439 (المجلس الثالث)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:16:33 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/07QawaedFeqh/03QawaedFeqh.mp3" type="audio/mpeg" length="15838981" />
+      <a10:updated>2019-02-05T13:16:33Z</a10:updated>
+      <itunes:duration>3960</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-12-03-1439 (المجلس الثالث)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 04QawaedFeqh</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-17-03-1439 (المجلس الرابع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:16:45 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/07QawaedFeqh/04QawaedFeqh.mp3" type="audio/mpeg" length="16929123" />
+      <a10:updated>2019-02-05T13:16:45Z</a10:updated>
+      <itunes:duration>4232</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 منظومة القواعد الفقهية لعبدالرحمن السعدي-ليلة الخميس-17-03-1439 (المجلس الرابع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 01Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 15-05-1439 (المجلس الأول )</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:16:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/01Zamzame.mp3" type="audio/mpeg" length="17902629" />
+      <a10:updated>2019-02-05T13:16:57Z</a10:updated>
+      <itunes:duration>5968</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 15-05-1439 (المجلس الأول )</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 02Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 22-05-1439 (المجلس الثاني)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:17:06 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/02Zamzame.mp3" type="audio/mpeg" length="20475037" />
+      <a10:updated>2019-02-05T13:17:06Z</a10:updated>
+      <itunes:duration>6825</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 22-05-1439 (المجلس الثاني)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 03Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 06-06-1439 (المجلس الثالث)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:17:09 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/03Zamzame.mp3" type="audio/mpeg" length="14277982" />
+      <a10:updated>2019-02-05T13:17:09Z</a10:updated>
+      <itunes:duration>4759</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 06-06-1439 (المجلس الثالث)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 04Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 13-06-1439 (المجلس الرابع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:17:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/04Zamzame.mp3" type="audio/mpeg" length="16056686" />
+      <a10:updated>2019-02-05T13:17:19Z</a10:updated>
+      <itunes:duration>5352</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 13-06-1439 (المجلس الرابع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 05Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 20-06-1439 (المجلس الخامس)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:17:33 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/05Zamzame.mp3" type="audio/mpeg" length="11815837" />
+      <a10:updated>2019-02-05T13:17:33Z</a10:updated>
+      <itunes:duration>3939</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 20-06-1439 (المجلس الخامس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 06Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 05-07-1439 (المجلس السادس)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:18:01 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/06Zamzame.mp3" type="audio/mpeg" length="12336353" />
+      <a10:updated>2019-02-05T13:18:01Z</a10:updated>
+      <itunes:duration>4112</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 05-07-1439 (المجلس السادس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 07Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 12-07-1439 (المجلس السابع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:17:43 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/07Zamzame.mp3" type="audio/mpeg" length="11499938" />
+      <a10:updated>2019-02-05T13:17:43Z</a10:updated>
+      <itunes:duration>3833</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 12-07-1439 (المجلس السابع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 08Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 19-07-1439 (المجلس الثامن )</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:18:00 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/08Zamzame.mp3" type="audio/mpeg" length="20234371" />
+      <a10:updated>2019-02-05T13:18:00Z</a10:updated>
+      <itunes:duration>6745</itunes:duration>
+      <itunes:episode>31</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 19-07-1439 (المجلس الثامن )</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 09Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 05-08-1439 (المجلس التاسع)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:18:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/09Zamzame.mp3" type="audio/mpeg" length="23683866" />
+      <a10:updated>2019-02-05T13:18:19Z</a10:updated>
+      <itunes:duration>7895</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 05-08-1439 (المجلس التاسع)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 10Zamzame</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 10-08-1439 (المجلس العاشر)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:18:27 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/08MandomatAlZamzame/10Zamzame.mp3" type="audio/mpeg" length="17439948" />
+      <a10:updated>2019-02-05T13:18:27Z</a10:updated>
+      <itunes:duration>5813</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 منظومة التفسير لعبد العزيز الزمزمي ليلة الخميس 10-08-1439 (المجلس العاشر)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - SayerElaAllah</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>09 قصيدة في السير إلى الله والدار الآخرة لابن سعدي بعد عصر الجمعة 14-06-1439</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:18:40 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/09sayerElaAllah/SayerElaAllah.mp3" type="audio/mpeg" length="15334766" />
+      <a10:updated>2019-02-05T13:18:40Z</a10:updated>
+      <itunes:duration>5112</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 قصيدة في السير إلى الله والدار الآخرة لابن سعدي بعد عصر الجمعة 14-06-1439</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - KholasahHasna'a</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>10 الخلاصة الحسناء من أذكار الصباح والمساء لصالح العصيمي ليلة السبت 15-06-1439</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:19:00 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/10KholasahHasna'a/KholasahHasna'a.mp3" type="audio/mpeg" length="12731638" />
+      <a10:updated>2019-02-05T13:19:00Z</a10:updated>
+      <itunes:duration>4244</itunes:duration>
+      <itunes:episode>35</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 الخلاصة الحسناء من أذكار الصباح والمساء لصالح العصيمي ليلة السبت 15-06-1439</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - BaqyatSalehat</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>11 الباقيات الصالحات من الأذكار بعد الصلوات لصالح العصيمي ليلة السبت 15-06-1439</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:18:59 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/11BaqyatSalehat/BaqyatSalehat.mp3" type="audio/mpeg" length="12074527" />
+      <a10:updated>2019-02-05T13:18:59Z</a10:updated>
+      <itunes:duration>4025</itunes:duration>
+      <itunes:episode>36</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الباقيات الصالحات من الأذكار بعد الصلوات لصالح العصيمي ليلة السبت 15-06-1439</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 01Orjoozah</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>12 شرح الأرجوزة المئية لابن أبي العز بعد عصر يوم الجمعة 13-07-1439 (المجلس الأول)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:19:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/12Orjoozah/01Orjoozah.mp3" type="audio/mpeg" length="20449959" />
+      <a10:updated>2019-02-05T13:19:19Z</a10:updated>
+      <itunes:duration>6817</itunes:duration>
+      <itunes:episode>37</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 شرح الأرجوزة المئية لابن أبي العز بعد عصر يوم الجمعة 13-07-1439 (المجلس الأول)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 02Orjoozah</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>12 شرح الأرجوزة المئية لابن أبي العزبعد مغرب ليلة السبت 14-07-1439 (المجلس الثاني)</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:19:15 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/12Orjoozah/02Orjoozah.mp3" type="audio/mpeg" length="15445656" />
+      <a10:updated>2019-02-05T13:19:15Z</a10:updated>
+      <itunes:duration>5149</itunes:duration>
+      <itunes:episode>38</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 شرح الأرجوزة المئية لابن أبي العزبعد مغرب ليلة السبت 14-07-1439 (المجلس الثاني)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج أصول العلم (المستوى الثاني) - 03Q&amp;A</guid>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+      <title>39- الإجابة على الأسئلة</title>
+      <description>• سلسلة : برنامج أصول العلم (المستوى الثاني)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Feb 2019 13:19:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/OsolAlElm/OsoolAlelmLevel2/12Orjoozah/03Q&amp;A.mp3" type="audio/mpeg" length="1145025" />
+      <a10:updated>2019-02-05T13:19:19Z</a10:updated>
+      <itunes:duration>382</itunes:duration>
+      <itunes:episode>39</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>39- الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/89bf0791-4468-4831-b928-d98600a5bf52/1</link>
+    </item>
+  </channel>
+</rss>

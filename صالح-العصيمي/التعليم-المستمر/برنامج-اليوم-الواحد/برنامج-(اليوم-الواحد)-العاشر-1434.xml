@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>برنامج (اليوم الواحد) العاشر 1434 | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    <description>سلسلة «برنامج (اليوم الواحد) العاشر 1434» ضمن «برنامج اليوم الواحد» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:47:33 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>برنامج (اليوم الواحد) العاشر 1434 | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>برنامج (اليوم الواحد) العاشر 1434 | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - NadmWaraqat01</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>01 شرح نظم الورقات للولاتي - المجلس 1</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:08:34 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/01NadmWaraqat/NadmWaraqat01.mp3" type="audio/mpeg" length="19179833" />
+      <a10:updated>2019-03-23T20:08:34Z</a10:updated>
+      <itunes:duration>9590</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 شرح نظم الورقات للولاتي - المجلس 1</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - NadmWaraqat02</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>01 شرح نظم الورقات للولاتي - المجلس 2</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:08:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/01NadmWaraqat/NadmWaraqat02.mp3" type="audio/mpeg" length="10732774" />
+      <a10:updated>2019-03-23T20:08:57Z</a10:updated>
+      <itunes:duration>5366</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 شرح نظم الورقات للولاتي - المجلس 2</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - NadmWaraqat03</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>01 شرح نظم الورقات للولاتي - المجلس 3</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:08:42 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/01NadmWaraqat/NadmWaraqat03.mp3" type="audio/mpeg" length="8925309" />
+      <a10:updated>2019-03-23T20:08:42Z</a10:updated>
+      <itunes:duration>4463</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 شرح نظم الورقات للولاتي - المجلس 3</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - NadmWaraqat04</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>01 شرح نظم الورقات للولاتي - المجلس 4</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:08:56 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/01NadmWaraqat/NadmWaraqat04.mp3" type="audio/mpeg" length="15880359" />
+      <a10:updated>2019-03-23T20:08:56Z</a10:updated>
+      <itunes:duration>7940</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 شرح نظم الورقات للولاتي - المجلس 4</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - NadmWaraqat05</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>01 شرح نظم الورقات للولاتي - المجلس 5</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:09:10 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/01NadmWaraqat/NadmWaraqat05.mp3" type="audio/mpeg" length="16827559" />
+      <a10:updated>2019-03-23T20:09:10Z</a10:updated>
+      <itunes:duration>8414</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 شرح نظم الورقات للولاتي - المجلس 5</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - QA</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>01 شرح نظم الورقات للولاتي - الإجابة على الأسئلة</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:09:01 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/01NadmWaraqat/QA.mp3" type="audio/mpeg" length="1369025" />
+      <a10:updated>2019-03-23T20:09:01Z</a10:updated>
+      <itunes:duration>685</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 شرح نظم الورقات للولاتي - الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - AlEteqadKhales01</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>02 الاعتقاد الخالص من الشك والانتقاد - المجلس 1</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:09:15 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/02AlEteqadKhales/AlEteqadKhales01.mp3" type="audio/mpeg" length="11265149" />
+      <a10:updated>2019-03-23T20:09:15Z</a10:updated>
+      <itunes:duration>5633</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 الاعتقاد الخالص من الشك والانتقاد - المجلس 1</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - AlEteqadKhales02</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>02 الاعتقاد الخالص من الشك والانتقاد - المجلس 2</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:09:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/02AlEteqadKhales/AlEteqadKhales02.mp3" type="audio/mpeg" length="9234808" />
+      <a10:updated>2019-03-23T20:09:19Z</a10:updated>
+      <itunes:duration>4617</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 الاعتقاد الخالص من الشك والانتقاد - المجلس 2</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - AlEteqadKhales03</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>02 الاعتقاد الخالص من الشك والانتقاد - المجلس 3</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:10:14 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/02AlEteqadKhales/AlEteqadKhales03.mp3" type="audio/mpeg" length="27595442" />
+      <a10:updated>2019-03-23T20:10:14Z</a10:updated>
+      <itunes:duration>13798</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 الاعتقاد الخالص من الشك والانتقاد - المجلس 3</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - TaleemAlMotalm01</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>03 تعليم المتعلم لإبراهيم الزرنوجي - المجلس 1</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:09:31 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/03TaleemAlMotalm/TaleemAlMotalm01.MP3" type="audio/mpeg" length="10710936" />
+      <a10:updated>2019-03-23T20:09:31Z</a10:updated>
+      <itunes:duration>5355</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 تعليم المتعلم لإبراهيم الزرنوجي - المجلس 1</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - TaleemAlMotalm02</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>03 تعليم المتعلم لإبراهيم الزرنوجي - المجلس 2</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:09:45 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/03TaleemAlMotalm/TaleemAlMotalm02.MP3" type="audio/mpeg" length="15788513" />
+      <a10:updated>2019-03-23T20:09:45Z</a10:updated>
+      <itunes:duration>7894</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 تعليم المتعلم لإبراهيم الزرنوجي - المجلس 2</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - TaleemAlMotalm03</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>03 تعليم المتعلم لإبراهيم الزرنوجي - المجلس 3</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:10:01 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/03TaleemAlMotalm/TaleemAlMotalm03.MP3" type="audio/mpeg" length="18995513" />
+      <a10:updated>2019-03-23T20:10:01Z</a10:updated>
+      <itunes:duration>9498</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 تعليم المتعلم لإبراهيم الزرنوجي - المجلس 3</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - AlAleeAlRutbah01</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>04 العالي الرتبة لأحمد الشمني - المجلس 1</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:10:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/04AlAleeAlRutbah/AlAleeAlRutbah01.MP3" type="audio/mpeg" length="19205538" />
+      <a10:updated>2019-03-23T20:10:19Z</a10:updated>
+      <itunes:duration>9603</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 العالي الرتبة لأحمد الشمني - المجلس 1</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - AlAleeAlRutbah02</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>04 العالي الرتبة لأحمد الشمني - المجلس 2</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:10:27 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/04AlAleeAlRutbah/AlAleeAlRutbah02.MP3" type="audio/mpeg" length="14994495" />
+      <a10:updated>2019-03-23T20:10:27Z</a10:updated>
+      <itunes:duration>7497</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 العالي الرتبة لأحمد الشمني - المجلس 2</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - AlAleeAlRutbah03</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>04 العالي الرتبة لأحمد الشمني - المجلس 3</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:10:46 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/04AlAleeAlRutbah/AlAleeAlRutbah03.MP3" type="audio/mpeg" length="9405858" />
+      <a10:updated>2019-03-23T20:10:46Z</a10:updated>
+      <itunes:duration>3135</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 العالي الرتبة لأحمد الشمني - المجلس 3</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج (اليوم الواحد) العاشر 1434 - AlAleeAlRutbah04</guid>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+      <title>04 العالي الرتبة لأحمد الشمني - المجلس 4</title>
+      <description>• سلسلة : برنامج (اليوم الواحد) العاشر 1434
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 23 Mar 2019 20:10:56 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/YawmWahed/10YawmWahed/04AlAleeAlRutbah/AlAleeAlRutbah04.MP3" type="audio/mpeg" length="34708193" />
+      <a10:updated>2019-03-23T20:10:56Z</a10:updated>
+      <itunes:duration>11569</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 العالي الرتبة لأحمد الشمني - المجلس 4</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/dd3e14b2-1b69-48e1-999e-5d188b5841f6/1</link>
+    </item>
+  </channel>
+</rss>

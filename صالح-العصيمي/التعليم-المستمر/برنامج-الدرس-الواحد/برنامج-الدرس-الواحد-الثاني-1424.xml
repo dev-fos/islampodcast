@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>برنامج الدرس الواحد الثاني 1424 | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    <description>سلسلة «برنامج الدرس الواحد الثاني 1424» ضمن «برنامج الدرس الواحد» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:47:10 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>برنامج الدرس الواحد الثاني 1424 | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>برنامج الدرس الواحد الثاني 1424 | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 01TafseerAyatTaharh</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>01 تفسير آية الطهارة من سورة المائدة للعلامة ابن عثيمين ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:05:49 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/01TafseerAyatTaharh.mp3" type="audio/mpeg" length="28803858" />
+      <a10:updated>2019-02-07T08:05:49Z</a10:updated>
+      <itunes:duration>7201</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 تفسير آية الطهارة من سورة المائدة للعلامة ابن عثيمين ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 02JamaAlQeraat</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>02 تحفة المقرئين والقارئين في حكم جمع القراءات في كلام رب العالمين للمارغني ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:06:07 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/02JamaAlQeraat.mp3" type="audio/mpeg" length="12795668" />
+      <a10:updated>2019-02-07T08:06:07Z</a10:updated>
+      <itunes:duration>3199</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 تحفة المقرئين والقارئين في حكم جمع القراءات في كلام رب العالمين للمارغني ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 03FadAlWoaa</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>03 فض الوعاء في أحاديث رفع اليدين في الدعاء للعلامة عبدالرحمن السيوطي  ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:11:42 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/03FadAlWoaa.mp3" type="audio/mpeg" length="22520857" />
+      <a10:updated>2019-02-07T08:11:42Z</a10:updated>
+      <itunes:duration>5630</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 فض الوعاء في أحاديث رفع اليدين في الدعاء للعلامة عبدالرحمن السيوطي  ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 04SeagAlHamd</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>04 جواب في صيغ الحمد لابن القيم ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:06:03 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/04SeagAlHamd.mp3" type="audio/mpeg" length="13007936" />
+      <a10:updated>2019-02-07T08:06:03Z</a10:updated>
+      <itunes:duration>3252</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 جواب في صيغ الحمد لابن القيم ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 05AlElm</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>05 العلم وأخلاق أهله للعلامة ابن باز ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:06:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/05AlElm.mp3" type="audio/mpeg" length="16424471" />
+      <a10:updated>2019-02-07T08:06:19Z</a10:updated>
+      <itunes:duration>4106</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 العلم وأخلاق أهله للعلامة ابن باز ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 06Asefat</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>06 كتاب الصفات للحافظ الدارقطني ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:06:32 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/06Asefat.mp3" type="audio/mpeg" length="27594256" />
+      <a10:updated>2019-02-07T08:06:32Z</a10:updated>
+      <itunes:duration>6898</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 كتاب الصفات للحافظ الدارقطني ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 07AdabAlAzaa</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>07 فتوى جامعة في آداب العزاء الشرعية للشيخ بكر أبو زيد ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:06:30 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/07AdabAlAzaa.mp3" type="audio/mpeg" length="9013376" />
+      <a10:updated>2019-02-07T08:06:30Z</a10:updated>
+      <itunes:duration>2253</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 فتوى جامعة في آداب العزاء الشرعية للشيخ بكر أبو زيد ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 08AsmaaRejalBukharee</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>08 القواعد المفيدة في معرفة أسماء الرجال في صحيح البخاري للشيخ محمد الصومالي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:06:48 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/08AsmaaRejalBukharee.mp3" type="audio/mpeg" length="18373629" />
+      <a10:updated>2019-02-07T08:06:48Z</a10:updated>
+      <itunes:duration>4593</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 القواعد المفيدة في معرفة أسماء الرجال في صحيح البخاري للشيخ محمد الصومالي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 09Helal</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>09 القول المنشور في هلال خير الشهور للعلامة عبدالحي اللكنوي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:06:50 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/09Helal.mp3" type="audio/mpeg" length="11510043" />
+      <a10:updated>2019-02-07T08:06:50Z</a10:updated>
+      <itunes:duration>2877</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 القول المنشور في هلال خير الشهور للعلامة عبدالحي اللكنوي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 10TakhreejAhadethMenhaj</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>10 تخريج الأحاديث والآثار الواقعة في المنهاج للبيضاوي للعلامة العراقي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:07:08 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/10TakhreejAhadethMenhaj.mp3" type="audio/mpeg" length="21905715" />
+      <a10:updated>2019-02-07T08:07:08Z</a10:updated>
+      <itunes:duration>5476</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 تخريج الأحاديث والآثار الواقعة في المنهاج للبيضاوي للعلامة العراقي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 11HadeethBinYadaySaa</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>11 الحكم الجديرة بالإذاعة من قوله ﷺ" بعثت بين يدي الساعة" للحافظ ابن رجب الحنبلي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:07:17 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/11HadeethBinYadaySaa.mp3" type="audio/mpeg" length="30432368" />
+      <a10:updated>2019-02-07T08:07:17Z</a10:updated>
+      <itunes:duration>7608</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الحكم الجديرة بالإذاعة من قوله ﷺ" بعثت بين يدي الساعة" للحافظ ابن رجب الحنبلي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 12OsoolAqaed</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>12 أصول العقائد الدينية لابن سعدي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:07:23 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/12OsoolAqaed.mp3" type="audio/mpeg" length="14418128" />
+      <a10:updated>2019-02-07T08:07:23Z</a10:updated>
+      <itunes:duration>3605</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 أصول العقائد الدينية لابن سعدي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 13Sharhgramee</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>13 شرح غرامي صحيح للحافظ ابن عبدالهادي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:07:34 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/13Sharhgramee.mp3" type="audio/mpeg" length="16555805" />
+      <a10:updated>2019-02-07T08:07:34Z</a10:updated>
+      <itunes:duration>4139</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 شرح غرامي صحيح للحافظ ابن عبدالهادي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 14ElmArejal</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>14 علم الرجال وأهميته للشيخ عبدالرحمن المعلمي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:08:21 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/14ElmArejal.mp3" type="audio/mpeg" length="16390208" />
+      <a10:updated>2019-02-07T08:08:21Z</a10:updated>
+      <itunes:duration>4098</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>14 علم الرجال وأهميته للشيخ عبدالرحمن المعلمي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 15SehamAlEsabh</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>15 سهام الإصابة في الدعوات المجابة للسيوطي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:07:49 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/15SehamAlEsabh.mp3" type="audio/mpeg" length="14606480" />
+      <a10:updated>2019-02-07T08:07:49Z</a10:updated>
+      <itunes:duration>3652</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>15 سهام الإصابة في الدعوات المجابة للسيوطي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 16AjwbatMasal8</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>16 أجوبة المسائل الثمان للعلامة محمد المعصومي  ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:11:12 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/16AjwbatMasal8.mp3" type="audio/mpeg" length="23018530" />
+      <a10:updated>2019-02-07T08:11:12Z</a10:updated>
+      <itunes:duration>5754</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>16 أجوبة المسائل الثمان للعلامة محمد المعصومي  ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 17ResalahFiAlfathAshrah</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>17 رسالة في الكلام على ألفاظ عشرة للشيخ الصناديقي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:08:00 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/17ResalahFiAlfathAshrah.mp3" type="audio/mpeg" length="9895664" />
+      <a10:updated>2019-02-07T08:08:00Z</a10:updated>
+      <itunes:duration>2474</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 رسالة في الكلام على ألفاظ عشرة للشيخ الصناديقي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 18TafseerSoratMulk</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>18 تفسير سورة الملك للشيخ أحمد بن سليمان باشا ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:08:20 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/18TafseerSoratMulk.mp3" type="audio/mpeg" length="21403856" />
+      <a10:updated>2019-02-07T08:08:20Z</a10:updated>
+      <itunes:duration>5351</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>18 تفسير سورة الملك للشيخ أحمد بن سليمان باشا ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 19AlEkhlasWaAlneyh</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>19 الإخلاص والنية للحافظ أبن أبي الدنيا ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:08:35 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/19AlEkhlasWaAlneyh.mp3" type="audio/mpeg" length="13644560" />
+      <a10:updated>2019-02-07T08:08:35Z</a10:updated>
+      <itunes:duration>3411</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>19 الإخلاص والنية للحافظ أبن أبي الدنيا ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 20TholathyatBukharee</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>20 شرح ثلاثيات الإمام البخاري للعلامة محمد البرماوي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:08:42 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/20TholathyatBukharee.mp3" type="audio/mpeg" length="22175840" />
+      <a10:updated>2019-02-07T08:08:42Z</a10:updated>
+      <itunes:duration>5544</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>20 شرح ثلاثيات الإمام البخاري للعلامة محمد البرماوي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 21QwaedArbaa</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>21 شرح القواعد الأربع للشيخ صالح الفوزان ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:08:52 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/21QwaedArbaa.mp3" type="audio/mpeg" length="18100224" />
+      <a10:updated>2019-02-07T08:08:52Z</a10:updated>
+      <itunes:duration>4525</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>21 شرح القواعد الأربع للشيخ صالح الفوزان ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 22BaqeatSalehat</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>22 جزء في تفسير الباقيات الصالحات وفضلها  للحافظ العلائ ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:09:28 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/22BaqeatSalehat.mp3" type="audio/mpeg" length="19622720" />
+      <a10:updated>2019-02-07T08:09:28Z</a10:updated>
+      <itunes:duration>4906</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>22 جزء في تفسير الباقيات الصالحات وفضلها  للحافظ العلائ ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 23JarhWaTadeel</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>23 ذكر من يعتمد قوله في الجرح والتعديل للحافظ الذهبي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:09:20 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/23JarhWaTadeel.mp3" type="audio/mpeg" length="18089840" />
+      <a10:updated>2019-02-07T08:09:20Z</a10:updated>
+      <itunes:duration>4522</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>23 ذكر من يعتمد قوله في الجرح والتعديل للحافظ الذهبي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 24ThamEkhtllafAlOmmah</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>24 إتمام المنة والنعمة في ذم اختلاف الأمة للعلامة عبداللطيف آل الشيخ ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:09:47 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/24ThamEkhtllafAlOmmah.mp3" type="audio/mpeg" length="30507104" />
+      <a10:updated>2019-02-07T08:09:47Z</a10:updated>
+      <itunes:duration>4576</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>24 إتمام المنة والنعمة في ذم اختلاف الأمة للعلامة عبداللطيف آل الشيخ ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 25AlAhadeethMawdoaa</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>25 الأحاديث الموضوعة لشيخ الإسلام ابن تيمية  ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:11:44 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/25AlAhadeethMawdoaa.mp3" type="audio/mpeg" length="16120354" />
+      <a10:updated>2019-02-07T08:11:44Z</a10:updated>
+      <itunes:duration>4030</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>25 الأحاديث الموضوعة لشيخ الإسلام ابن تيمية  ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 26AnasehaAlMokhtasa</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>26 النصيحة المختصة لابن الحبال  ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:12:02 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/26AnasehaAlMokhtasa.mp3" type="audio/mpeg" length="17958942" />
+      <a10:updated>2019-02-07T08:12:02Z</a10:updated>
+      <itunes:duration>4489</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>26 النصيحة المختصة لابن الحبال  ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 27TafseerANaser</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>27 تفسير سورة النصر للحافظ ابن رجب الحنبلي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:09:50 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/27TafseerANaser.mp3" type="audio/mpeg" length="22401920" />
+      <a10:updated>2019-02-07T08:09:50Z</a10:updated>
+      <itunes:duration>5600</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>27 تفسير سورة النصر للحافظ ابن رجب الحنبلي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 28SefatAssalah</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>28 صفة صلاة النبي للعلامة ابن عثيمين  ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 28 Nov 2020 17:13:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/28SefatAssalah.mp3" type="audio/mpeg" length="79887232" />
+      <a10:updated>2020-11-28T17:13:57Z</a10:updated>
+      <itunes:duration>6657</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>28 صفة صلاة النبي للعلامة ابن عثيمين  ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 29AlWasetah</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>29 الواسطة بين الحق والخلق لشيخ الإسلام ابن تيمية  ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 03 Apr 2019 17:29:17 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/29AlWasetah.mp3" type="audio/mpeg" length="30511917" />
+      <a10:updated>2019-04-03T17:29:17Z</a10:updated>
+      <itunes:duration>3814</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>29 الواسطة بين الحق والخلق لشيخ الإسلام ابن تيمية  ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثاني 1424 - 30AlIslamDenKamel</guid>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+      <title>30 الإسلام دين كامل للعلامة محمد الأمين الشنقيطي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثاني 1424
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:10:10 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/002-AlDarsAlWahid-1424/30AlIslamDenKamel.mp3" type="audio/mpeg" length="25133609" />
+      <a10:updated>2019-02-07T08:10:10Z</a10:updated>
+      <itunes:duration>6283</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>30 الإسلام دين كامل للعلامة محمد الأمين الشنقيطي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/a834f52f-8674-4247-bf2d-8f8d5d8af13d/1</link>
+    </item>
+  </channel>
+</rss>

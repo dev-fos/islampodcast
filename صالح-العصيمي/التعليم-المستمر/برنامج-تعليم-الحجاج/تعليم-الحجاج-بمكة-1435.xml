@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>تعليم الحجاج بمكة 1435 | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    <description>سلسلة «تعليم الحجاج بمكة 1435» ضمن «برنامج تعليم الحجاج» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:47:36 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>تعليم الحجاج بمكة 1435 | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>تعليم الحجاج بمكة 1435 | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - MaaniFateha</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>01 معاني الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي ( المجلس )</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:20:50 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/01MaaniFateha/MaaniFateha.mp3" type="audio/mpeg" length="36212736" />
+      <a10:updated>2019-02-07T13:20:50Z</a10:updated>
+      <itunes:duration>7243</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 معاني الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي ( المجلس )</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AllwameMnAlkalemAljawameh01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>03 اللوامع من الكلم الجوامع لصالح بن عبد الله العصيمي - المجلس 1</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:20:01 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/03AllwameMnAlkalemAljawameh/AllwameMnAlkalemAljawameh01.mp3" type="audio/mpeg" length="20725760" />
+      <a10:updated>2019-02-07T13:20:01Z</a10:updated>
+      <itunes:duration>4145</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 اللوامع من الكلم الجوامع لصالح بن عبد الله العصيمي - المجلس 1</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - QasedhFeAlserElAllahAbenSadeh01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>04 قصيدة في السير إلى الله والدار الآخرة لابن سعدي - المجلس</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:20:49 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/04QasedhFeAlserElAllahAbenSadeh/QasedhFeAlserElAllahAbenSadeh01.mp3" type="audio/mpeg" length="13071662" />
+      <a10:updated>2019-02-07T13:20:49Z</a10:updated>
+      <itunes:duration>2614</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 قصيدة في السير إلى الله والدار الآخرة لابن سعدي - المجلس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - QasedhFeAlserElAllahAbenSadeh-Soalat02</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>04 قصيدة في السير إلى الله والدار الآخرة لابن سعدي - الإجابة على الأسئلة</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:20:54 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/04QasedhFeAlserElAllahAbenSadeh/QasedhFeAlserElAllahAbenSadeh-Soalat02.mp3" type="audio/mpeg" length="2546102" />
+      <a10:updated>2019-02-07T13:20:54Z</a10:updated>
+      <itunes:duration>509</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 قصيدة في السير إلى الله والدار الآخرة لابن سعدي - الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - Alnoreen01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>05 النورين في شرف المصطفى وفضل المدينتين لصالح بن عبد الله العصيمي - المجلس 1</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:21:45 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/05AlnoreenFeSharefAlmostfaWaFadelAlmadenteen/Alnoreen01.mp3" type="audio/mpeg" length="41611264" />
+      <a10:updated>2019-02-07T13:21:45Z</a10:updated>
+      <itunes:duration>8322</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 النورين في شرف المصطفى وفضل المدينتين لصالح بن عبد الله العصيمي - المجلس 1</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AlbaqeatAlsalehat</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>06 الباقيات الصالحات من الأذكار بعد الصلوات لصالح بن عبد الله العصيمي ( المجلس )</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:21:38 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/06AlbaqeatAlsalehat/AlbaqeatAlsalehat.mp3" type="audio/mpeg" length="19111936" />
+      <a10:updated>2019-02-07T13:21:38Z</a10:updated>
+      <itunes:duration>3822</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 الباقيات الصالحات من الأذكار بعد الصلوات لصالح بن عبد الله العصيمي ( المجلس )</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - ManthometAlkaberLLhajawe01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>07 منظومة الكبائر للحجاوي - المجلس</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:21:59 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/07ManthometAlkaberLLhajawe/ManthometAlkaberLLhajawe01.mp3" type="audio/mpeg" length="21862502" />
+      <a10:updated>2019-02-07T13:21:59Z</a10:updated>
+      <itunes:duration>3858</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 منظومة الكبائر للحجاوي - المجلس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - ManthometAlkaberLLhajawe-Soalat02</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>07 منظومة الكبائر للحجاوي - الإجابة على الأسئلة</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:21:53 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/07ManthometAlkaberLLhajawe/ManthometAlkaberLLhajawe-Soalat02.mp3" type="audio/mpeg" length="1351622" />
+      <a10:updated>2019-02-07T13:21:53Z</a10:updated>
+      <itunes:duration>270</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 منظومة الكبائر للحجاوي - الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - MoktaserAsolAlaqedAbenSade</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>09 مختصر في أصول العقائد الدينية لابن سعدي (المجلس )</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:22:18 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/09MoktaserAsolAlaqedAbenSade/MoktaserAsolAlaqedAbenSade.mp3" type="audio/mpeg" length="27881472" />
+      <a10:updated>2019-02-07T13:22:18Z</a10:updated>
+      <itunes:duration>5576</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 مختصر في أصول العقائد الدينية لابن سعدي (المجلس )</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AlkolashAlhasnae01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>10 الخلاصة الحسناء من أذكار الصباح والمساء لصالح بن عبد الله العصيمي - المجلس</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:22:17 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/10AlkolashAlhasnae/AlkolashAlhasnae01.mp3" type="audio/mpeg" length="16107902" />
+      <a10:updated>2019-02-07T13:22:17Z</a10:updated>
+      <itunes:duration>3222</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 الخلاصة الحسناء من أذكار الصباح والمساء لصالح بن عبد الله العصيمي - المجلس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AlkolashAlhasnae-Soalat02</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>10 الخلاصة الحسناء من أذكار الصباح والمساء لصالح بن عبد الله العصيمي - الإجابة على الأسئلة</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:22:23 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/10AlkolashAlhasnae/AlkolashAlhasnae-Soalat02.mp3" type="audio/mpeg" length="4555622" />
+      <a10:updated>2019-02-07T13:22:23Z</a10:updated>
+      <itunes:duration>911</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 الخلاصة الحسناء من أذكار الصباح والمساء لصالح بن عبد الله العصيمي - الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AlhathAlAjtemaAlkalemhAbenSade01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>11 الحث على اجتماع كلمة المسلمين لابن سعدي - المجلس</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:22:38 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/11AlhathAlAjtemaAlkalemhAbenSade/AlhathAlAjtemaAlkalemhAbenSade01.mp3" type="audio/mpeg" length="20482982" />
+      <a10:updated>2019-02-07T13:22:38Z</a10:updated>
+      <itunes:duration>4097</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الحث على اجتماع كلمة المسلمين لابن سعدي - المجلس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AlhathAlAjtemaAlkalemhAbenSade-Soalat02</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>11 الحث على اجتماع كلمة المسلمين لابن سعدي - الإجابة على الأسئلة</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:22:32 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/11AlhathAlAjtemaAlkalemhAbenSade/AlhathAlAjtemaAlkalemhAbenSade-Soalat02.mp3" type="audio/mpeg" length="2093702" />
+      <a10:updated>2019-02-07T13:22:32Z</a10:updated>
+      <itunes:duration>419</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الحث على اجتماع كلمة المسلمين لابن سعدي - الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AltahqeqWaAledah01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - المجلس 1</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 16:30:34 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/12AltahqeqWaAledahLkatheMenMsaelAlhajAbenBaz/AltahqeqWaAledah01.mp3" type="audio/mpeg" length="42012672" />
+      <a10:updated>2019-02-07T16:30:34Z</a10:updated>
+      <itunes:duration>8403</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - المجلس 1</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AltahqeqWaAledah02</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - المجلس 2</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 16:31:56 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/12AltahqeqWaAledahLkatheMenMsaelAlhajAbenBaz/AltahqeqWaAledah02.mp3" type="audio/mpeg" length="35258368" />
+      <a10:updated>2019-02-07T16:31:56Z</a10:updated>
+      <itunes:duration>7052</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - المجلس 2</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AltahqeqWaAledah03</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - المجلس 3</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 16:30:00 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/12AltahqeqWaAledahLkatheMenMsaelAlhajAbenBaz/AltahqeqWaAledah03.mp3" type="audio/mpeg" length="12217502" />
+      <a10:updated>2019-02-07T16:30:00Z</a10:updated>
+      <itunes:duration>2444</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - المجلس 3</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AltahqeqWaAledah-Soalat04</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - الإجابة على الأسئلة</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:22:44 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/12AltahqeqWaAledahLkatheMenMsaelAlhajAbenBaz/AltahqeqWaAledah-Soalat04.mp3" type="audio/mpeg" length="8171582" />
+      <a10:updated>2019-02-07T13:22:44Z</a10:updated>
+      <itunes:duration>1634</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 التحقيق والإيضاح لكثير من مسائل الحج و العمرة و الزيارة لابن باز - الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AladabAlasherh01</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>13 الأداب العشرة لصالح بن عبد الله العصيمي - المجلس</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:23:14 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/13AladabAlasherh/AladabAlasherh01.mp3" type="audio/mpeg" length="13389902" />
+      <a10:updated>2019-02-07T13:23:14Z</a10:updated>
+      <itunes:duration>2678</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 الأداب العشرة لصالح بن عبد الله العصيمي - المجلس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">تعليم الحجاج بمكة 1435 - AladabAlasherh-Soalat02</guid>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+      <title>13 الأداب العشرة لصالح بن عبد الله العصيمي - الإجابة على الأسئلة</title>
+      <description>• سلسلة : تعليم الحجاج بمكة 1435
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 13:22:50 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TaleemAlhojaj/01TaleemAlHojaj(Makka)/03TaleemAlhojaj1435/13AladabAlasherh/AladabAlasherh-Soalat02.mp3" type="audio/mpeg" length="4621622" />
+      <a10:updated>2019-02-07T13:22:50Z</a10:updated>
+      <itunes:duration>924</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 الأداب العشرة لصالح بن عبد الله العصيمي - الإجابة على الأسئلة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/b6a1581b-ce75-4721-9ce7-8f824cdef416/1</link>
+    </item>
+  </channel>
+</rss>

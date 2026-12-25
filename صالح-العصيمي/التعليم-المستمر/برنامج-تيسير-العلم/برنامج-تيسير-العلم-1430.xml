@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>برنامج تيسير العلم 1430 | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    <description>سلسلة «برنامج تيسير العلم 1430» ضمن «برنامج تيسير العلم» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:47:41 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>برنامج تيسير العلم 1430 | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>برنامج تيسير العلم 1430 | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - TatheemAlelm</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>01 تعظيم العلم لصالح بن عبد الله العصيمي</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 08:58:23 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/01TatheemAlelm/TatheemAlelm.mp3" type="audio/mpeg" length="74581394" />
+      <a10:updated>2020-07-29T08:58:23Z</a10:updated>
+      <itunes:duration>10654</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 تعظيم العلم لصالح بن عبد الله العصيمي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - QuaedFikhia</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>02 منظومة القواعد الفقهية لعبدالرحمن السعدي</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 08:58:26 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/02QuaedFikhia/QuaedFikhia.mp3" type="audio/mpeg" length="30579096" />
+      <a10:updated>2020-07-29T08:58:26Z</a10:updated>
+      <itunes:duration>5097</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 منظومة القواعد الفقهية لعبدالرحمن السعدي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - ShorotSalat</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>03 شروط الصلاة واركانها وواجباتها  لمحمد بن عبد الوهاب</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:02:11 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/03ShorotSalat/ShorotSalat.mp3" type="audio/mpeg" length="36122149" />
+      <a10:updated>2020-07-29T09:02:11Z</a10:updated>
+      <itunes:duration>5160</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 شروط الصلاة واركانها وواجباتها  لمحمد بن عبد الوهاب</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - ThalathtOsool</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>04 ثلاثة الأصول وأدلتها لمحمد بن عبدالوهاب</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 08:59:09 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/04ThalathtOsool/ThalathtOsool.mp3" type="audio/mpeg" length="50703177" />
+      <a10:updated>2020-07-29T08:59:09Z</a10:updated>
+      <itunes:duration>7243</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 ثلاثة الأصول وأدلتها لمحمد بن عبدالوهاب</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed1</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الأول</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:03:53 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed1.mp3" type="audio/mpeg" length="71338971" />
+      <a10:updated>2020-07-29T09:03:53Z</a10:updated>
+      <itunes:duration>10191</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed2</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثاني</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 08:59:47 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed2.mp3" type="audio/mpeg" length="43417051" />
+      <a10:updated>2020-07-29T08:59:47Z</a10:updated>
+      <itunes:duration>6202</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed3</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثالث</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:00:18 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed3.mp3" type="audio/mpeg" length="36776411" />
+      <a10:updated>2020-07-29T09:00:18Z</a10:updated>
+      <itunes:duration>5254</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed4</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الرابع</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:00:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed4.mp3" type="audio/mpeg" length="49252937" />
+      <a10:updated>2020-07-29T09:00:57Z</a10:updated>
+      <itunes:duration>7036</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الرابع</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed5</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الخامس</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:01:39 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed5.mp3" type="audio/mpeg" length="53398857" />
+      <a10:updated>2020-07-29T09:01:39Z</a10:updated>
+      <itunes:duration>7628</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الخامس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed6</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السادس</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:05:27 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed6.mp3" type="audio/mpeg" length="36017006" />
+      <a10:updated>2020-07-29T09:05:27Z</a10:updated>
+      <itunes:duration>5145</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السادس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed7</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السابع</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:02:41 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed7.mp3" type="audio/mpeg" length="37194789" />
+      <a10:updated>2020-07-29T09:02:41Z</a10:updated>
+      <itunes:duration>5314</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السابع</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KetabTawheed8</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثامن</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:02:58 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/05KetabTawheed/KetabTawheed8.mp3" type="audio/mpeg" length="19469166" />
+      <a10:updated>2020-07-29T09:02:58Z</a10:updated>
+      <itunes:duration>2781</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثامن</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - QuaedArba</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>06 القواعد الأربع لمحمد بن عبدالوهاب</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:04:06 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/06QuaedArba/QuaedArba.mp3" type="audio/mpeg" length="12516206" />
+      <a10:updated>2020-07-29T09:04:06Z</a10:updated>
+      <itunes:duration>1788</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 القواعد الأربع لمحمد بن عبدالوهاب</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Wastiah1</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>07 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الأول</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:04:38 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/07Wastiah/Wastiah1.mp3" type="audio/mpeg" length="39733394" />
+      <a10:updated>2020-07-29T09:04:38Z</a10:updated>
+      <itunes:duration>5676</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Wastiah2</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>07 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثاني</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:05:05 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/07Wastiah/Wastiah2.mp3" type="audio/mpeg" length="33891840" />
+      <a10:updated>2020-07-29T09:05:05Z</a10:updated>
+      <itunes:duration>4842</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - NokhbatFikar</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>08 نخبة الفِكَر لابن حجر العسقلاني</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:05:53 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/08NokhbatFikar/NokhbatFikar.mp3" type="audio/mpeg" length="60523886" />
+      <a10:updated>2020-07-29T09:05:53Z</a10:updated>
+      <itunes:duration>8646</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 نخبة الفِكَر لابن حجر العسقلاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - MokaddimATafsir1</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>09 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة - المجلس الأول</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:06:01 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/09MokaddimATafsir/MokaddimATafsir1.mp3" type="audio/mpeg" length="42423771" />
+      <a10:updated>2020-07-29T09:06:01Z</a10:updated>
+      <itunes:duration>6061</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - MokaddimATafsir2</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>09 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة - المجلس الثاني</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:06:21 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/09MokaddimATafsir/MokaddimATafsir2.mp3" type="audio/mpeg" length="33989486" />
+      <a10:updated>2020-07-29T09:06:21Z</a10:updated>
+      <itunes:duration>4856</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Tahawia</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>10 العقيدة الطحاوية لأبي جعفر الطحاوي</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:06:56 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/10Tahawia/Tahawia.mp3" type="audio/mpeg" length="69782309" />
+      <a10:updated>2020-07-29T09:06:56Z</a10:updated>
+      <itunes:duration>9969</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 العقيدة الطحاوية لأبي جعفر الطحاوي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - AlArbaeenNawaweah1</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>11 الأربعين النووية لشرف الدين النووي - المجلس الأول</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:06:58 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/11AlArbaeenNawaweah/AlArbaeenNawaweah1.mp3" type="audio/mpeg" length="45951269" />
+      <a10:updated>2020-07-29T09:06:58Z</a10:updated>
+      <itunes:duration>5744</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الأربعين النووية لشرف الدين النووي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - AlArbaeenNawaweah2</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>11 الأربعين النووية لشرف الدين النووي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:07:26 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/11AlArbaeenNawaweah/AlArbaeenNawaweah2.mp3" type="audio/mpeg" length="37175589" />
+      <a10:updated>2020-07-29T09:07:26Z</a10:updated>
+      <itunes:duration>5311</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الأربعين النووية لشرف الدين النووي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - AlArbaeenNawaweah3</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>11 الأربعين النووية لشرف الدين النووي - المجلس الثالث</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:07:09 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/11AlArbaeenNawaweah/AlArbaeenNawaweah3.mp3" type="audio/mpeg" length="13170103" />
+      <a10:updated>2020-07-29T09:07:09Z</a10:updated>
+      <itunes:duration>1881</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الأربعين النووية لشرف الدين النووي - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - TayseerMojla</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>12 التيسير المجلى في نظم القواعد المثلى لابن سبهان</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:07:49 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/12TayseerModjla/TayseerMojla.mp3" type="audio/mpeg" length="49814674" />
+      <a10:updated>2020-07-29T09:07:49Z</a10:updated>
+      <itunes:duration>7116</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 التيسير المجلى في نظم القواعد المثلى لابن سبهان</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - AlWarkat1</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>13 الورقات لأبي المعالي الجويني - المجلس الأول</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:07:59 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/13AlWarkat/AlWarkat1.mp3" type="audio/mpeg" length="40264046" />
+      <a10:updated>2020-07-29T09:07:59Z</a10:updated>
+      <itunes:duration>5752</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 الورقات لأبي المعالي الجويني - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - AlWarkat2</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>13 الورقات لأبي المعالي الجويني - المجلس الثاني</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:08:18 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/13AlWarkat/AlWarkat2.mp3" type="audio/mpeg" length="34139063" />
+      <a10:updated>2020-07-29T09:08:18Z</a10:updated>
+      <itunes:duration>4877</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 الورقات لأبي المعالي الجويني - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - AlWarkat3</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>13 الورقات لأبي المعالي الجويني - المجلس الثالث</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:08:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/13AlWarkat/AlWarkat3.mp3" type="audio/mpeg" length="24237897" />
+      <a10:updated>2020-07-29T09:08:19Z</a10:updated>
+      <itunes:duration>3463</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 الورقات لأبي المعالي الجويني - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - TafseerKisarMofassel</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>14 تفسير قصار المفصل لصالح بن عبد الله العصيمي</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:08:59 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/14TafseerKisarMofassel/TafseerKisarMofassel.mp3" type="audio/mpeg" length="51872496" />
+      <a10:updated>2020-07-29T09:08:59Z</a10:updated>
+      <itunes:duration>6484</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>14 تفسير قصار المفصل لصالح بن عبد الله العصيمي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - NadhmHiliah</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>15 نظم الحلية الصغير لابن سبهان</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:08:51 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/15NadhmHilia/NadhmHiliah.mp3" type="audio/mpeg" length="38686720" />
+      <a10:updated>2020-07-29T09:08:51Z</a10:updated>
+      <itunes:duration>4836</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>15 نظم الحلية الصغير لابن سبهان</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - KaseedaSayr</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>16 قصيدة في السير إلى الله والدار الآخرة لابن سعدي</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:09:03 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/16KaseedaSayr/KaseedaSayr.mp3" type="audio/mpeg" length="13652532" />
+      <a10:updated>2020-07-29T09:09:03Z</a10:updated>
+      <itunes:duration>2275</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>16 قصيدة في السير إلى الله والدار الآخرة لابن سعدي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Adjorramia1</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الأول</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:09:32 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/17Adjorramia/Adjorramia1.mp3" type="audio/mpeg" length="40280320" />
+      <a10:updated>2020-07-29T09:09:32Z</a10:updated>
+      <itunes:duration>5754</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Adjorramia2</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثاني</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:09:36 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/17Adjorramia/Adjorramia2.mp3" type="audio/mpeg" length="40211017" />
+      <a10:updated>2020-07-29T09:09:36Z</a10:updated>
+      <itunes:duration>5744</itunes:duration>
+      <itunes:episode>31</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Adjorramia3</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثالث</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:09:58 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/17Adjorramia/Adjorramia3.mp3" type="audio/mpeg" length="33435611" />
+      <a10:updated>2020-07-29T09:09:58Z</a10:updated>
+      <itunes:duration>4777</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Adjorramia4</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الرابع</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:10:03 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/17Adjorramia/Adjorramia4.mp3" type="audio/mpeg" length="33701120" />
+      <a10:updated>2020-07-29T09:10:03Z</a10:updated>
+      <itunes:duration>4814</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الرابع</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Adjorramia5</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الخامس</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:12:21 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/17Adjorramia/Adjorramia5.mp3" type="audio/mpeg" length="46530011" />
+      <a10:updated>2020-07-29T09:12:21Z</a10:updated>
+      <itunes:duration>6647</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الخامس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Adjorramia6</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس السادس</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:12:04 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/17Adjorramia/Adjorramia6.mp3" type="audio/mpeg" length="25731840" />
+      <a10:updated>2020-07-29T09:12:04Z</a10:updated>
+      <itunes:duration>3676</itunes:duration>
+      <itunes:episode>35</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس السادس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - 18AlBaina</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>18 البينة في اقتباس العلم والحذق فيه لصالح بن عبد الله العصيمي</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:10:46 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/18AlBaina.mp3" type="audio/mpeg" length="11543760" />
+      <a10:updated>2020-07-29T09:10:46Z</a10:updated>
+      <itunes:duration>5772</itunes:duration>
+      <itunes:episode>36</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>18 البينة في اقتباس العلم والحذق فيه لصالح بن عبد الله العصيمي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج تيسير العلم 1430 - Qustions</guid>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+      <title>37- أسئلة البرنامج</title>
+      <description>• سلسلة : برنامج تيسير العلم 1430
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Jul 2020 09:10:45 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/TayseerAlElm/TayseerAlElm02-1430/Qustions.mp3" type="audio/mpeg" length="4162968" />
+      <a10:updated>2020-07-29T09:10:45Z</a10:updated>
+      <itunes:duration>2081</itunes:duration>
+      <itunes:episode>37</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>37- أسئلة البرنامج</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9b35c84d-6e51-4b00-9704-d026fd4c1a98/1</link>
+    </item>
+  </channel>
+</rss>
