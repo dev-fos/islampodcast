@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>طلب العلم | الشيخ أ.د. خالد بن عثمان السبت</title>
+    <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    <description>سلسلة «طلب العلم» من دروس الشيخ أ.د. خالد بن عثمان السبت.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 16 Dec 2026 05:29:36 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%AE%D8%A7%D9%84%D8%AF-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA/khaledalsabt.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>طلب العلم | الشيخ أ.د. خالد بن عثمان السبت</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%AE%D8%A7%D9%84%D8%AF-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA/khaledalsabt.jpg</url>
+      <title>طلب العلم | الشيخ أ.د. خالد بن عثمان السبت</title>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">طلب العلم - f2076</guid>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+      <title>1- الدرس الأول</title>
+      <description>• سلسلة : طلب العلم
+
+• الشيخ / أ.د. خالد بن عثمان السبت
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 18 Jun 2024 01:39:53 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/khaledalsabt.com/migrated/f2076.mp3" type="audio/mpeg" length="3413674" />
+      <a10:updated>2024-06-18T01:39:53Z</a10:updated>
+      <itunes:duration>1707</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>1- الدرس الأول</itunes:title>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">طلب العلم - f2074</guid>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+      <title>2- الدرس الثاني</title>
+      <description>• سلسلة : طلب العلم
+
+• الشيخ / أ.د. خالد بن عثمان السبت
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 18 Jun 2024 01:39:53 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/khaledalsabt.com/migrated/f2074.mp3" type="audio/mpeg" length="3321802" />
+      <a10:updated>2024-06-18T01:39:53Z</a10:updated>
+      <itunes:duration>1661</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>2- الدرس الثاني</itunes:title>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">طلب العلم - f2073</guid>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+      <title>3- الدرس الثالث</title>
+      <description>• سلسلة : طلب العلم
+
+• الشيخ / أ.د. خالد بن عثمان السبت
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 18 Jun 2024 01:39:53 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/khaledalsabt.com/migrated/f2073.mp3" type="audio/mpeg" length="5402746" />
+      <a10:updated>2024-06-18T01:39:53Z</a10:updated>
+      <itunes:duration>2701</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>3- الدرس الثالث</itunes:title>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">طلب العلم - f2071</guid>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+      <title>4- الدرس الرابع</title>
+      <description>• سلسلة : طلب العلم
+
+• الشيخ / أ.د. خالد بن عثمان السبت
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 18 Jun 2024 01:39:52 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/khaledalsabt.com/migrated/f2071.mp3" type="audio/mpeg" length="2427706" />
+      <a10:updated>2024-06-18T01:39:52Z</a10:updated>
+      <itunes:duration>1214</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>4- الدرس الرابع</itunes:title>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">طلب العلم - f2068</guid>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+      <title>5- الدرس الخامس</title>
+      <description>• سلسلة : طلب العلم
+
+• الشيخ / أ.د. خالد بن عثمان السبت
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 18 Jun 2024 01:39:51 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/khaledalsabt.com/migrated/f2068.mp3" type="audio/mpeg" length="1647514" />
+      <a10:updated>2024-06-18T01:39:51Z</a10:updated>
+      <itunes:duration>824</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>5- الدرس الخامس</itunes:title>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">طلب العلم - f2067</guid>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+      <title>6- الدرس السادس</title>
+      <description>• سلسلة : طلب العلم
+
+• الشيخ / أ.د. خالد بن عثمان السبت
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 18 Jun 2024 01:39:51 Z</pubDate>
+      <enclosure url="https://files.zadapps.info/khaledalsabt.com/migrated/f2067.mp3" type="audio/mpeg" length="3559114" />
+      <a10:updated>2024-06-18T01:39:51Z</a10:updated>
+      <itunes:duration>1780</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>6- الدرس السادس</itunes:title>
+      <link>https://khaledalsabt.com/series/category/11/طلب-العلم</link>
+    </item>
+  </channel>
+</rss>

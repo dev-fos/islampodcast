@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>سورة الفجر | الشيخ د. عثمان بن محمد الخميس</title>
+    <link>https://othmanalkhamees.com/lesson/74</link>
+    <description>سلسلة «سورة الفجر» ضمن «التفسير» من دروس الشيخ د. عثمان بن محمد الخميس.</description>
+    <language>ar</language>
+    <lastBuildDate>Sat, 12 Dec 2026 04:16:11 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>سورة الفجر | الشيخ د. عثمان بن محمد الخميس</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg</url>
+      <title>سورة الفجر | الشيخ د. عثمان بن محمد الخميس</title>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">سورة الفجر - audio_Y2DgDdqVw2o</guid>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+      <title>1- تفسير سورة الفجر من الاية 14 إلي آخر السورة جزء 1</title>
+      <description>• سلسلة : سورة الفجر
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 20 Apr 2026 09:36:23 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_Y2DgDdqVw2o.m4a" type="audio/mp4" length="6485005" />
+      <a10:updated>2026-04-20T09:36:23Z</a10:updated>
+      <itunes:duration>401</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>1- تفسير سورة الفجر من الاية 14 إلي آخر السورة جزء 1</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سورة الفجر - audio_ZQHcnUFfh14</guid>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+      <title>2- تفسير سورة الفجر من الاية 14 إلي آخر السورة جزء 2</title>
+      <description>• سلسلة : سورة الفجر
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 20 Apr 2026 09:36:33 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_ZQHcnUFfh14.m4a" type="audio/mp4" length="6544874" />
+      <a10:updated>2026-04-20T09:36:33Z</a10:updated>
+      <itunes:duration>404</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>2- تفسير سورة الفجر من الاية 14 إلي آخر السورة جزء 2</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سورة الفجر - audio_oOMJPLJzUlk</guid>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+      <title>3- الشيخ عثمان الخميس تفسير سورة الفجر الآية 01 ــ 14 جزء 2</title>
+      <description>• سلسلة : سورة الفجر
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 20 Apr 2026 09:36:42 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_oOMJPLJzUlk.m4a" type="audio/mp4" length="7642500" />
+      <a10:updated>2026-04-20T09:36:42Z</a10:updated>
+      <itunes:duration>472</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>3- الشيخ عثمان الخميس تفسير سورة الفجر الآية 01 ــ 14 جزء 2</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سورة الفجر - audio_la130INi8Fs</guid>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+      <title>4- الشيخ عثمان الخميس تفسير سورة الفجر الآية 01 ــ 14 جزء 1</title>
+      <description>• سلسلة : سورة الفجر
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 20 Apr 2026 09:36:51 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_la130INi8Fs.m4a" type="audio/mp4" length="8571396" />
+      <a10:updated>2026-04-20T09:36:51Z</a10:updated>
+      <itunes:duration>530</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>4- الشيخ عثمان الخميس تفسير سورة الفجر الآية 01 ــ 14 جزء 1</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سورة الفجر - audio_yHvAaFX6nfA</guid>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+      <title>5- تفسير سورة الفجر من الاية 14 إلي آخر السورة جزء 3</title>
+      <description>• سلسلة : سورة الفجر
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 20 Apr 2026 09:36:59 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_yHvAaFX6nfA.m4a" type="audio/mp4" length="6608550" />
+      <a10:updated>2026-04-20T09:36:59Z</a10:updated>
+      <itunes:duration>408</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>5- تفسير سورة الفجر من الاية 14 إلي آخر السورة جزء 3</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">سورة الفجر - audio_7RFHAHldwZs</guid>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+      <title>6- تفسير سورة الفجر مختصرة - حلقة واحدة - 20 دقيقة</title>
+      <description>• سلسلة : سورة الفجر
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 20 Apr 2026 09:37:07 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_7RFHAHldwZs.m4a" type="audio/mp4" length="18867230" />
+      <a10:updated>2026-04-20T09:37:07Z</a10:updated>
+      <itunes:duration>1166</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>6- تفسير سورة الفجر مختصرة - حلقة واحدة - 20 دقيقة</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/74</link>
+    </item>
+  </channel>
+</rss>

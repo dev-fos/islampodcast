@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>برنامج الدرس الواحد الثالث 1425 | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    <description>سلسلة «برنامج الدرس الواحد الثالث 1425» ضمن «برنامج الدرس الواحد» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:47:10 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>برنامج الدرس الواحد الثالث 1425 | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>برنامج الدرس الواحد الثالث 1425 | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 01AlGayatAlQoswa</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>01 الغاية القصوى في الكلام على آية التقوى للفاكهاني ( المجلس )</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:13:09 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/01AlGayatAlQoswa.mp3" type="audio/mpeg" length="22824960" />
+      <a10:updated>2019-02-07T08:13:09Z</a10:updated>
+      <itunes:duration>5706</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 الغاية القصوى في الكلام على آية التقوى للفاكهاني ( المجلس )</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 02HokmAlMawled</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>02 رسالة في حكم المولد للعلامة الشوكاني ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Nov 2019 06:15:31 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/02HokmAlMawled.mp3" type="audio/mpeg" length="17213539" />
+      <a10:updated>2019-11-01T06:15:31Z</a10:updated>
+      <itunes:duration>2459</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 رسالة في حكم المولد للعلامة الشوكاني ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 03TadeemAlFatwa</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>03 تعظيم الفتيا للحافظ ابن الجوزي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:13:32 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/03TadeemAlFatwa.mp3" type="audio/mpeg" length="25223168" />
+      <a10:updated>2019-02-07T08:13:32Z</a10:updated>
+      <itunes:duration>6306</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 تعظيم الفتيا للحافظ ابن الجوزي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 04BeAyAqelWaDeen</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>04 بأي عقل ودين للعلامة عبد المحسن العباد ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:13:39 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/04BeAyAqelWaDeen.mp3" type="audio/mpeg" length="19893872" />
+      <a10:updated>2019-02-07T08:13:39Z</a10:updated>
+      <itunes:duration>4973</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 بأي عقل ودين للعلامة عبد المحسن العباد ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 05ADajal</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>05 رسالة في ذكر أحاديث الدجال للعلامة السعدي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:13:48 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/05ADajal.mp3" type="audio/mpeg" length="16887808" />
+      <a10:updated>2019-02-07T08:13:48Z</a10:updated>
+      <itunes:duration>4222</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 رسالة في ذكر أحاديث الدجال للعلامة السعدي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 06TajreedTawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>06 تجريد التوحيد المفيد للعلامة المقدسي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:14:12 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/06TajreedTawheed.mp3" type="audio/mpeg" length="38369280" />
+      <a10:updated>2019-02-07T08:14:12Z</a10:updated>
+      <itunes:duration>9592</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 تجريد التوحيد المفيد للعلامة المقدسي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 07ADorrah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>07 الدرة الثمينة في ما يشرع ويمنع في حق قاصد مسجد المدينة للعلامة ابن حمدان ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:14:06 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/07ADorrah.mp3" type="audio/mpeg" length="18192637" />
+      <a10:updated>2019-02-07T08:14:06Z</a10:updated>
+      <itunes:duration>4548</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 الدرة الثمينة في ما يشرع ويمنع في حق قاصد مسجد المدينة للعلامة ابن حمدان ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 08TafseerAlEkhlas</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>08 الكلام على تفسير سورة الإخلاص للحافظ ابن رجب الحنبلي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:14:26 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/08TafseerAlEkhlas.mp3" type="audio/mpeg" length="21151744" />
+      <a10:updated>2019-02-07T08:14:26Z</a10:updated>
+      <itunes:duration>5288</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 الكلام على تفسير سورة الإخلاص للحافظ ابن رجب الحنبلي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 09NasehaJameah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>09 نصيحة جامعة للعلامة  فيصل آل مبارك ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:14:25 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/09NasehaJameah.mp3" type="audio/mpeg" length="10290701" />
+      <a10:updated>2019-02-07T08:14:25Z</a10:updated>
+      <itunes:duration>3430</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 نصيحة جامعة للعلامة  فيصل آل مبارك ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 10KashfAlKorbah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>10 كشف الكربة في وصف أهل الغربة للحافظ ابن رجب الحنبلي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 03 Apr 2019 17:33:24 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/10KashfAlKorbah.mp3" type="audio/mpeg" length="47083437" />
+      <a10:updated>2019-04-03T17:33:24Z</a10:updated>
+      <itunes:duration>5885</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 كشف الكربة في وصف أهل الغربة للحافظ ابن رجب الحنبلي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 11FadelElmAsalf</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>11 فضل علم السلف للحافظ ابن رجب الحنبلي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:15:07 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/11FadelElmAsalf.mp3" type="audio/mpeg" length="29411328" />
+      <a10:updated>2019-02-07T08:15:07Z</a10:updated>
+      <itunes:duration>7353</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 فضل علم السلف للحافظ ابن رجب الحنبلي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 12RoyatAllah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>12 كتاب في رؤية الله تعالى .. للفقيه ابن النحاس ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:15:08 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/12RoyatAllah.mp3" type="audio/mpeg" length="11669504" />
+      <a10:updated>2019-02-07T08:15:08Z</a10:updated>
+      <itunes:duration>2917</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 كتاب في رؤية الله تعالى .. للفقيه ابن النحاس ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 13AlAjobaAlhameedah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>13 الأجوبة الحميدة عن الأسئلة المفيدة للعلامة ابن مانع ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:15:22 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/13AlAjobaAlhameedah.mp3" type="audio/mpeg" length="14591815" />
+      <a10:updated>2019-02-07T08:15:22Z</a10:updated>
+      <itunes:duration>4864</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 الأجوبة الحميدة عن الأسئلة المفيدة للعلامة ابن مانع ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 14AhmeatAlElm</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>14 أهمية العلم في محاربة الأفكار الهدامة لابن باز ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:15:26 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/14AhmeatAlElm.mp3" type="audio/mpeg" length="18663424" />
+      <a10:updated>2019-02-07T08:15:26Z</a10:updated>
+      <itunes:duration>4666</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>14 أهمية العلم في محاربة الأفكار الهدامة لابن باز ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 15ADorrahAlMokhtasarh</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>15 الدرة المختصرة للعلامة ابن سعدي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:15:46 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/15ADorrahAlMokhtasarh.mp3" type="audio/mpeg" length="25782272" />
+      <a10:updated>2019-02-07T08:15:46Z</a10:updated>
+      <itunes:duration>6446</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>15 الدرة المختصرة للعلامة ابن سعدي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 16TafseerTawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>16 شرح تفسير كلمة التوحيد للفوزان ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:16:20 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/16TafseerTawheed.mp3" type="audio/mpeg" length="24966084" />
+      <a10:updated>2019-02-07T08:16:20Z</a10:updated>
+      <itunes:duration>8322</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>16 شرح تفسير كلمة التوحيد للفوزان ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 17AlGeebah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>17 النصائح المفيدة في تحريم الغيبة للشيخ العليط ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:16:01 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/17AlGeebah.mp3" type="audio/mpeg" length="15400960" />
+      <a10:updated>2019-02-07T08:16:01Z</a10:updated>
+      <itunes:duration>3850</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>17 النصائح المفيدة في تحريم الغيبة للشيخ العليط ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 18MinAhkamSalat</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>18 من أحكام الصلاة للعلامة ابن عثيمين ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:16:23 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/18MinAhkamSalat.mp3" type="audio/mpeg" length="23401245" />
+      <a10:updated>2019-02-07T08:16:23Z</a10:updated>
+      <itunes:duration>7800</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>18 من أحكام الصلاة للعلامة ابن عثيمين ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 19AlElamBeFdelZamzam</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>19 الإعلامُ المُلتزَم بفضيلةِ زمزم للغَزِّي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:16:35 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/19AlElamBeFdelZamzam.mp3" type="audio/mpeg" length="14010956" />
+      <a10:updated>2019-02-07T08:16:35Z</a10:updated>
+      <itunes:duration>3503</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>19 الإعلامُ المُلتزَم بفضيلةِ زمزم للغَزِّي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 20TalbAlElm</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>20 مسائل في طلب العلم وأقسامه للحافظ الذهبي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:16:45 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/20TalbAlElm.mp3" type="audio/mpeg" length="24268800" />
+      <a10:updated>2019-02-07T08:16:45Z</a10:updated>
+      <itunes:duration>6067</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>20 مسائل في طلب العلم وأقسامه للحافظ الذهبي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 21AlJahmeah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>21 الرد على الجهمية لابن منده ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:16:58 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/21AlJahmeah.mp3" type="audio/mpeg" length="25619041" />
+      <a10:updated>2019-02-07T08:16:58Z</a10:updated>
+      <itunes:duration>8540</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>21 الرد على الجهمية لابن منده ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 22AlIslamDeenARosol</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>22 مقدمة تشتمل على أن جميع الرسل كان دينهم الاسلام للحافظ ابن رجب الحنبلي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:16:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/22AlIslamDeenARosol.mp3" type="audio/mpeg" length="9763653" />
+      <a10:updated>2019-02-07T08:16:57Z</a10:updated>
+      <itunes:duration>1220</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>22 مقدمة تشتمل على أن جميع الرسل كان دينهم الاسلام للحافظ ابن رجب الحنبلي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 23Bayqooneah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>23 التقريرات السنية شرح المنظومة البيقونية لحسن المشاط ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:17:17 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/23Bayqooneah.mp3" type="audio/mpeg" length="21192704" />
+      <a10:updated>2019-02-07T08:17:17Z</a10:updated>
+      <itunes:duration>5298</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>23 التقريرات السنية شرح المنظومة البيقونية لحسن المشاط ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 24WojoobTaatAllah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>24 قاعدة مختصرة في وجوب طاعة الله ورسوله وولاة الأمور لشيخ الاسلام ابن تيمية ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:17:18 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/24WojoobTaatAllah.mp3" type="audio/mpeg" length="19003392" />
+      <a10:updated>2019-02-07T08:17:18Z</a10:updated>
+      <itunes:duration>4751</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>24 قاعدة مختصرة في وجوب طاعة الله ورسوله وولاة الأمور لشيخ الاسلام ابن تيمية ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 25AlBaethAlaAlKhalas</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>25 الباعث على الخلاص للحافظ العراقي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:17:38 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/25AlBaethAlaAlKhalas.mp3" type="audio/mpeg" length="22637111" />
+      <a10:updated>2019-02-07T08:17:38Z</a10:updated>
+      <itunes:duration>5659</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>25 الباعث على الخلاص للحافظ العراقي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 26MarasedAlMatala</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>26 مراصد المطالع للعلامة السيوطي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:17:45 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/26MarasedAlMatala.mp3" type="audio/mpeg" length="30234624" />
+      <a10:updated>2019-02-07T08:17:45Z</a10:updated>
+      <itunes:duration>7559</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>26 مراصد المطالع للعلامة السيوطي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 27FaslAlJawab</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>27 فصل الجواب للعلامة حسن آل الشيخ ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:17:56 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/27FaslAlJawab.mp3" type="audio/mpeg" length="18814976" />
+      <a10:updated>2019-02-07T08:17:56Z</a10:updated>
+      <itunes:duration>4704</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>27 فصل الجواب للعلامة حسن آل الشيخ ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 28KitabAlTawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>28 كتاب التوحيد للحافظ ابن رجب الحنبلي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:18:14 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/28KitabAlTawheed.mp3" type="audio/mpeg" length="32606208" />
+      <a10:updated>2019-02-07T08:18:14Z</a10:updated>
+      <itunes:duration>8152</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>28 كتاب التوحيد للحافظ ابن رجب الحنبلي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 29AlWasaelAlMofeedah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>29 الوسائل المفيدة للحياة السعيدة لابن سعدي ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:18:14 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/29AlWasaelAlMofeedah.mp3" type="audio/mpeg" length="18661520" />
+      <a10:updated>2019-02-07T08:18:14Z</a10:updated>
+      <itunes:duration>4665</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>29 الوسائل المفيدة للحياة السعيدة لابن سعدي ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج الدرس الواحد الثالث 1425 - 30Waseah</guid>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+      <title>30 وصية نافعة للشيخ فيصل آل مبارك ( المجلس)</title>
+      <description>• سلسلة : برنامج الدرس الواحد الثالث 1425
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 07 Feb 2019 08:18:41 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/DarsWahed/003-AlDarsAlWahid-1425/30Waseah.mp3" type="audio/mpeg" length="30656512" />
+      <a10:updated>2019-02-07T08:18:41Z</a10:updated>
+      <itunes:duration>7664</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>30 وصية نافعة للشيخ فيصل آل مبارك ( المجلس)</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/9a1e0bc1-58a7-435c-9b83-457b60213940/1</link>
+    </item>
+  </channel>
+</rss>

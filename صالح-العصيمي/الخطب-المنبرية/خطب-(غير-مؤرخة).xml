@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>خطب (غير مؤرخة) | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    <description>سلسلة «خطب (غير مؤرخة)» ضمن «الخطب المنبرية» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:46:04 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>خطب (غير مؤرخة) | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>خطب (غير مؤرخة) | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 01Osol</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>01- أصول عظيمة في أيام الامتحانات</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:42 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/01Osol.mp3" type="audio/mpeg" length="2518688" />
+      <a10:updated>2019-02-01T13:36:42Z</a10:updated>
+      <itunes:duration>630</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01- أصول عظيمة في أيام الامتحانات</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 02Asabeel</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>02- السبيل لإقامة الحقوق اللازمة على العبد</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:47 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/02Asabeel.mp3" type="audio/mpeg" length="2490032" />
+      <a10:updated>2019-02-01T13:36:47Z</a10:updated>
+      <itunes:duration>623</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02- السبيل لإقامة الحقوق اللازمة على العبد</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 03Hasanat</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>03- العبد بين الحسنات والسيئات</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:47 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/03Hasanat.mp3" type="audio/mpeg" length="2936864" />
+      <a10:updated>2019-02-01T13:36:47Z</a10:updated>
+      <itunes:duration>734</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03- العبد بين الحسنات والسيئات</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 04Duaa</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>04- شرح أحد الأدعية من أطراف النهار</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:52 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/04Duaa.mp3" type="audio/mpeg" length="2854912" />
+      <a10:updated>2019-02-01T13:36:52Z</a10:updated>
+      <itunes:duration>571</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04- شرح أحد الأدعية من أطراف النهار</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 05Tawheed</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>05- عظيم مقام توحيد رب العالمين</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:52 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/05Tawheed.mp3" type="audio/mpeg" length="2448992" />
+      <a10:updated>2019-02-01T13:36:52Z</a10:updated>
+      <itunes:duration>612</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05- عظيم مقام توحيد رب العالمين</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 06Jomaa</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>06- فضائل الجمعة</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/06Jomaa.mp3" type="audio/mpeg" length="3878912" />
+      <a10:updated>2019-02-01T13:36:57Z</a10:updated>
+      <itunes:duration>776</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06- فضائل الجمعة</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 07DeHeja</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>07- فضل عشر ذي الحجة</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:57 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/07DeHeja.mp3" type="audio/mpeg" length="2715824" />
+      <a10:updated>2019-02-01T13:36:57Z</a10:updated>
+      <itunes:duration>679</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07- فضل عشر ذي الحجة</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 08Yuheb</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>08- لايؤمن أحدكم حتى يحب</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:37:02 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/08Yuheb.mp3" type="audio/mpeg" length="3100672" />
+      <a10:updated>2019-02-01T13:37:02Z</a10:updated>
+      <itunes:duration>620</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08- لايؤمن أحدكم حتى يحب</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 09HefzNafs</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>09- مقصد حفظ النفس في الدين</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:37:02 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/09HefzNafs.mp3" type="audio/mpeg" length="2498816" />
+      <a10:updated>2019-02-01T13:37:02Z</a10:updated>
+      <itunes:duration>625</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09- مقصد حفظ النفس في الدين</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 10RahmtAllah</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>10- من رحمة الله</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:37:07 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/10RahmtAllah.mp3" type="audio/mpeg" length="2859008" />
+      <a10:updated>2019-02-01T13:37:07Z</a10:updated>
+      <itunes:duration>572</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10- من رحمة الله</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 11Ashoraa</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>11- يوم عاشوراء</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:37:07 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/11Ashoraa.mp3" type="audio/mpeg" length="2859008" />
+      <a10:updated>2019-02-01T13:37:07Z</a10:updated>
+      <itunes:duration>572</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11- يوم عاشوراء</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 12MinJawahrQuran</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>12- من جواهر القرآن في هداية الانسان</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:36 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/12MinJawahrQuran.mp3" type="audio/mpeg" length="3407872" />
+      <a10:updated>2019-02-01T13:36:36Z</a10:updated>
+      <itunes:duration>682</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12- من جواهر القرآن في هداية الانسان</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 13AlAmalAasaleh</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>13- العمل الذي يرضاه الله عز وجل</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:42 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/13AlAmalAasaleh.mp3" type="audio/mpeg" length="6316032" />
+      <a10:updated>2019-02-01T13:36:42Z</a10:updated>
+      <itunes:duration>1263</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13- العمل الذي يرضاه الله عز وجل</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">خطب (غير مؤرخة) - 14EtbaaNabi</guid>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+      <title>14- اتباع النبي صلى الله عليه وسلم</title>
+      <description>• سلسلة : خطب (غير مؤرخة)
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 01 Feb 2019 13:36:28 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/AlkhotabWaAlkalemat/khotab/khotab-mp3/Undefined/14EtbaaNabi.mp3" type="audio/mpeg" length="3433759" />
+      <a10:updated>2019-02-01T13:36:28Z</a10:updated>
+      <itunes:duration>687</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>14- اتباع النبي صلى الله عليه وسلم</itunes:title>
+      <link>https://j-eman.net/sounds/lectures/ff5d21e9-013d-4fee-bb4a-c5de346a6958/1</link>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>شرح مختصر لكتاب القواعد الأربع للشيخ محمد بن عبر الوهاب | الشيخ د. عثمان بن محمد الخميس</title>
+    <link>https://www.othmanalkhamees.com/lesson/134</link>
+    <description>سلسلة «شرح مختصر لكتاب القواعد الأربع للشيخ محمد بن عبر الوهاب» ضمن «العقيدة» من دروس الشيخ د. عثمان بن محمد الخميس.
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/8524</description>
+    <language>ar</language>
+    <lastBuildDate>Sat, 12 Dec 2026 04:19:20 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>شرح مختصر لكتاب القواعد الأربع للشيخ محمد بن عبر الوهاب | الشيخ د. عثمان بن محمد الخميس</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg</url>
+      <title>شرح مختصر لكتاب القواعد الأربع للشيخ محمد بن عبر الوهاب | الشيخ د. عثمان بن محمد الخميس</title>
+      <link>https://www.othmanalkhamees.com/lesson/134</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">شرح مختصر لكتاب القواعد الأربع للشيخ محمد بن عبر الوهاب - audio_YYd8qxA41jg</guid>
+      <link>https://www.othmanalkhamees.com/lesson/134</link>
+      <title>3 من 17 – برنامج مفاتح الطلب – الكتاب الثالث : القواعد الأربع / الشيخ د. عثمان الخميس</title>
+      <description>• سلسلة : شرح مختصر لكتاب القواعد الأربع للشيخ محمد بن عبر الوهاب
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• تصفح الكتاب على المكتبة الشاملة : https://shamela.ws/book/8524
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Wed, 29 Apr 2026 11:37:44 Z</pubDate>
+      <enclosure url="https://www.othmanalkhamees.com/uploads/audio/altafseer/audio_YYd8qxA41jg.m4a" type="audio/mp4" length="26081995" />
+      <a10:updated>2026-04-29T11:37:44Z</a10:updated>
+      <itunes:duration>1612</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>3 من 17 – برنامج مفاتح الطلب – الكتاب الثالث : القواعد الأربع / الشيخ د. عثمان الخميس</itunes:title>
+      <link>https://www.othmanalkhamees.com/lesson/134</link>
+    </item>
+  </channel>
+</rss>

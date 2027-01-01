@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>برنامج مهمات العلم الثاني 1432 | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    <description>سلسلة «برنامج مهمات العلم الثاني 1432» ضمن «برنامج مهمات العلم» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:48:14 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>برنامج مهمات العلم الثاني 1432 | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>برنامج مهمات العلم الثاني 1432 | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - TatheemAlelm</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>01 تعظيم العلم لصالح بن عبد الله العصيمي</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Mar 2019 11:27:37 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/01TatheemAlelm/TatheemAlelm.mp3" type="audio/mpeg" length="43139978" />
+      <a10:updated>2019-03-05T11:27:37Z</a10:updated>
+      <itunes:duration>10785</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 تعظيم العلم لصالح بن عبد الله العصيمي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - ThalathtOsool1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>02 ثلاثة الأصول وأدلتها لمحمد بن عبد الوهاب - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 19 Feb 2019 08:00:45 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/02ThalathtOsool/ThalathtOsool1.mp3" type="audio/mpeg" length="22872100" />
+      <a10:updated>2019-02-19T08:00:45Z</a10:updated>
+      <itunes:duration>5718</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 ثلاثة الأصول وأدلتها لمحمد بن عبد الوهاب - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - ThalathtOsool2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>02 ثلاثة الأصول وأدلتها لمحمد بن عبد الوهاب - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 19 Feb 2019 08:00:30 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/02ThalathtOsool/ThalathtOsool2.mp3" type="audio/mpeg" length="17409687" />
+      <a10:updated>2019-02-19T08:00:30Z</a10:updated>
+      <itunes:duration>4352</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 ثلاثة الأصول وأدلتها لمحمد بن عبد الوهاب - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - AlqwaedAlfiqhiah</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>03 منظومة القواعد الفقهية لعبدالرحمن السعدي</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 16 Feb 2019 16:29:04 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/03AlqwaedAlfiqhiah/AlqwaedAlfiqhiah.mp3" type="audio/mpeg" length="25816104" />
+      <a10:updated>2019-02-16T16:29:04Z</a10:updated>
+      <itunes:duration>6454</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 منظومة القواعد الفقهية لعبدالرحمن السعدي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Wastiah1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>04 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Mar 2019 11:27:01 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/04Wastiah/Wastiah1.mp3" type="audio/mpeg" length="23911974" />
+      <a10:updated>2019-03-05T11:27:01Z</a10:updated>
+      <itunes:duration>5978</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Wastiah2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>04 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Mar 2019 11:26:58 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/04Wastiah/Wastiah2.mp3" type="audio/mpeg" length="17694309" />
+      <a10:updated>2019-03-05T11:26:58Z</a10:updated>
+      <itunes:duration>2212</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Wastiah3</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>04 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثالث</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Tue, 05 Mar 2019 11:27:03 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/04Wastiah/Wastiah3.mp3" type="audio/mpeg" length="2760732" />
+      <a10:updated>2019-03-05T11:27:03Z</a10:updated>
+      <itunes:duration>690</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - AlArbaeenNawaweah1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>05 الأربعين النووية لشرف الدين النووي - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 16 Feb 2019 16:29:00 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/05AlArbaeenNawaweah/AlArbaeenNawaweah1.mp3" type="audio/mpeg" length="27013569" />
+      <a10:updated>2019-02-16T16:29:00Z</a10:updated>
+      <itunes:duration>6753</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 الأربعين النووية لشرف الدين النووي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - AlArbaeenNawaweah2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>05 الأربعين النووية لشرف الدين النووي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sat, 16 Feb 2019 16:29:42 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/05AlArbaeenNawaweah/AlArbaeenNawaweah2.mp3" type="audio/mpeg" length="23532758" />
+      <a10:updated>2019-02-16T16:29:42Z</a10:updated>
+      <itunes:duration>5883</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 الأربعين النووية لشرف الدين النووي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - AlArbaeenNawaweah3</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>05 الأربعين النووية لشرف الدين النووي - المجلس الثالث</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Thu, 12 Sep 2019 15:35:44 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/05AlArbaeenNawaweah/AlArbaeenNawaweah3.mp3" type="audio/mpeg" length="21852144" />
+      <a10:updated>2019-09-12T15:35:44Z</a10:updated>
+      <itunes:duration>5463</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 الأربعين النووية لشرف الدين النووي - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - KetabTawheed1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:03:44 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/06KetabTawheed/KetabTawheed1.mp3" type="audio/mpeg" length="22992251" />
+      <a10:updated>2019-02-15T15:03:44Z</a10:updated>
+      <itunes:duration>5748</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - KetabTawheed2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:03:44 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/06KetabTawheed/KetabTawheed2.mp3" type="audio/mpeg" length="16955353" />
+      <a10:updated>2019-02-15T15:03:44Z</a10:updated>
+      <itunes:duration>4239</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - KetabTawheed3</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثالث</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:04:10 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/06KetabTawheed/KetabTawheed3.mp3" type="audio/mpeg" length="32747105" />
+      <a10:updated>2019-02-15T15:04:10Z</a10:updated>
+      <itunes:duration>8187</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - KetabTawheed4</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الرابع</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:04:18 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/06KetabTawheed/KetabTawheed4.mp3" type="audio/mpeg" length="42505302" />
+      <a10:updated>2019-02-15T15:04:18Z</a10:updated>
+      <itunes:duration>10626</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الرابع</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - KetabTawheed5</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الخامس</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:05:07 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/06KetabTawheed/KetabTawheed5.mp3" type="audio/mpeg" length="24985080" />
+      <a10:updated>2019-02-15T15:05:07Z</a10:updated>
+      <itunes:duration>6246</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الخامس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - KetabTawheed6</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السادس</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:04:33 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/06KetabTawheed/KetabTawheed6.mp3" type="audio/mpeg" length="17650210" />
+      <a10:updated>2019-02-15T15:04:33Z</a10:updated>
+      <itunes:duration>4413</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السادس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - OsoolTafseer</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>07 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:05:13 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/07OsoolTafseer/OsoolTafseer.mp3" type="audio/mpeg" length="47667217" />
+      <a10:updated>2019-02-15T15:05:13Z</a10:updated>
+      <itunes:duration>11917</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - MobtadaFiAlfeqh1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>08 المبتدأ في الفقه على مذهب الإمام أحمد ابن حنبل لصالح بن عبد الله العصيمي - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:05:23 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/08MobtadaFiAlfeqh/MobtadaFiAlfeqh1.mp3" type="audio/mpeg" length="16101776" />
+      <a10:updated>2019-02-15T15:05:23Z</a10:updated>
+      <itunes:duration>4025</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 المبتدأ في الفقه على مذهب الإمام أحمد ابن حنبل لصالح بن عبد الله العصيمي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - MobtadaFiAlfeqh2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>08 المبتدأ في الفقه على مذهب الإمام أحمد ابن حنبل لصالح بن عبد الله العصيمي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:05:37 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/08MobtadaFiAlfeqh/MobtadaFiAlfeqh2.mp3" type="audio/mpeg" length="28610981" />
+      <a10:updated>2019-02-15T15:05:37Z</a10:updated>
+      <itunes:duration>7153</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 المبتدأ في الفقه على مذهب الإمام أحمد ابن حنبل لصالح بن عبد الله العصيمي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Alajromiah1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>09 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:13 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/09Alajromiah/Alajromiah1.mp3" type="audio/mpeg" length="39928068" />
+      <a10:updated>2019-02-15T15:06:13Z</a10:updated>
+      <itunes:duration>9982</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Alajromiah2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>09 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:05:52 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/09Alajromiah/Alajromiah2.mp3" type="audio/mpeg" length="18201400" />
+      <a10:updated>2019-02-15T15:05:52Z</a10:updated>
+      <itunes:duration>4550</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - NokhbatAlfikar1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>10 نخبة الفِكَر لابن حجر العسقلاني - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:07:13 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/10NokhbatAlfikar/NokhbatAlfikar1.mp3" type="audio/mpeg" length="16818815" />
+      <a10:updated>2019-02-15T15:07:13Z</a10:updated>
+      <itunes:duration>4205</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 نخبة الفِكَر لابن حجر العسقلاني - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - NokhbatAlfikar2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>10 نخبة الفِكَر لابن حجر العسقلاني - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:07:18 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/10NokhbatAlfikar/NokhbatAlfikar2.mp3" type="audio/mpeg" length="23675331" />
+      <a10:updated>2019-02-15T15:07:18Z</a10:updated>
+      <itunes:duration>5919</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 نخبة الفِكَر لابن حجر العسقلاني - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Alwraqat1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>11 الورقات لأبي المعالي الجويني - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:28 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/11Alwraqat/Alwraqat1.mp3" type="audio/mpeg" length="42036471" />
+      <a10:updated>2019-02-15T15:06:28Z</a10:updated>
+      <itunes:duration>10509</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الورقات لأبي المعالي الجويني - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Alwraqat2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>11 الورقات لأبي المعالي الجويني - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:33 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/11Alwraqat/Alwraqat2.mp3" type="audio/mpeg" length="24028595" />
+      <a10:updated>2019-02-15T15:06:33Z</a10:updated>
+      <itunes:duration>6007</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 الورقات لأبي المعالي الجويني - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Tafseer1</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>12 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:37 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/12Tafseer/Tafseer1.mp3" type="audio/mpeg" length="7721444" />
+      <a10:updated>2019-02-15T15:06:37Z</a10:updated>
+      <itunes:duration>1930</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Tafseer2</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>12 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:48 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/12Tafseer/Tafseer2.mp3" type="audio/mpeg" length="17488476" />
+      <a10:updated>2019-02-15T15:06:48Z</a10:updated>
+      <itunes:duration>4372</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - Tafseer3</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>12 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الثالث</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:46 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/12Tafseer/Tafseer3.mp3" type="audio/mpeg" length="9908285" />
+      <a10:updated>2019-02-15T15:06:46Z</a10:updated>
+      <itunes:duration>2477</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - NagmMonbehat</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>29- نجم المنبهات عند ختم المهمات</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:59 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/13NagmMonbehat/NagmMonbehat.mp3" type="audio/mpeg" length="8390361" />
+      <a10:updated>2019-02-15T15:06:59Z</a10:updated>
+      <itunes:duration>2098</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>29- نجم المنبهات عند ختم المهمات</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم الثاني 1432 - WasayaKhatm</guid>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+      <title>30- وصايا ختم البرنامج</title>
+      <description>• سلسلة : برنامج مهمات العلم الثاني 1432
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 15 Feb 2019 15:06:56 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1432/14WasayaKhatm/WasayaKhatm.mp3" type="audio/mpeg" length="2249286" />
+      <a10:updated>2019-02-15T15:06:56Z</a10:updated>
+      <itunes:duration>562</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>30- وصايا ختم البرنامج</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/81c68a44-da08-4cd1-a449-7107575a1bea/1</link>
+    </item>
+  </channel>
+</rss>

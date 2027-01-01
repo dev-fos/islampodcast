@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>برنامج مهمات العلم التاسع 1439 | الشيخ د. صالح العُصَيمِيّ</title>
+    <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    <description>سلسلة «برنامج مهمات العلم التاسع 1439» ضمن «برنامج مهمات العلم» من دروس الشيخ د. صالح بن عبد الله بن حمد العصيمي.</description>
+    <language>ar</language>
+    <lastBuildDate>Sun, 20 Dec 2026 03:48:02 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>برنامج مهمات العلم التاسع 1439 | الشيخ د. صالح العُصَيمِيّ</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/dev-fos/islampodcast/main/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D9%85%D9%8A/alosyme.jpg</url>
+      <title>برنامج مهمات العلم التاسع 1439 | الشيخ د. صالح العُصَيمِيّ</title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Ta3themal3elm1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>01 تعظيم العلم لصالح بن عبد الله العصيمي - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 06:09:49 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/01Ta3themal3elm/Ta3themal3elm1.mp3" type="audio/mpeg" length="33393664" />
+      <a10:updated>2019-01-20T06:09:49Z</a10:updated>
+      <itunes:duration>8348</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 تعظيم العلم لصالح بن عبد الله العصيمي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Ta3themal3elm2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>01 تعظيم العلم لصالح بن عبد الله العصيمي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 06:08:24 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/01Ta3themal3elm/Ta3themal3elm2.mp3" type="audio/mpeg" length="24019780" />
+      <a10:updated>2019-01-20T06:08:24Z</a10:updated>
+      <itunes:duration>6005</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 تعظيم العلم لصالح بن عبد الله العصيمي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - ThalathtOsool1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>02 ثلاثة الأصول وأدلتها لمحمد بن عبدالوهاب - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 06:11:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/02ThalathtOsool/ThalathtOsool1.mp3" type="audio/mpeg" length="15594768" />
+      <a10:updated>2019-01-20T06:11:19Z</a10:updated>
+      <itunes:duration>3899</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 ثلاثة الأصول وأدلتها لمحمد بن عبدالوهاب - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - ThalathtOsool2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>02 ثلاثة الأصول وأدلتها لمحمد بن عبدالوهاب - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 05:39:31 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/02ThalathtOsool/ThalathtOsool2.mp3" type="audio/mpeg" length="21504606" />
+      <a10:updated>2019-01-20T05:39:31Z</a10:updated>
+      <itunes:duration>5376</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 ثلاثة الأصول وأدلتها لمحمد بن عبدالوهاب - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - fadl-aleslaam1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>03 فضل الإسلام لمحمد بن عبدالوهاب - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 06:14:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/03fadl-aleslaam/fadl-aleslaam1.mp3" type="audio/mpeg" length="35011712" />
+      <a10:updated>2019-01-20T06:14:19Z</a10:updated>
+      <itunes:duration>8753</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 فضل الإسلام لمحمد بن عبدالوهاب - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - fadl-aleslaam2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>03 فضل الإسلام لمحمد بن عبدالوهاب - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 05:44:35 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/03fadl-aleslaam/fadl-aleslaam2.mp3" type="audio/mpeg" length="23367578" />
+      <a10:updated>2019-01-20T05:44:35Z</a10:updated>
+      <itunes:duration>5842</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>03 فضل الإسلام لمحمد بن عبدالوهاب - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 01Tawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 05:45:13 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/04Tawheed/01Tawheed.mp3" type="audio/mpeg" length="15202641" />
+      <a10:updated>2019-01-20T05:45:13Z</a10:updated>
+      <itunes:duration>3801</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 02Tawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 05:50:11 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/04Tawheed/02Tawheed.mp3" type="audio/mpeg" length="26741426" />
+      <a10:updated>2019-01-20T05:50:11Z</a10:updated>
+      <itunes:duration>2006</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 03Tawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثالث</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 05:54:40 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/04Tawheed/03Tawheed.mp3" type="audio/mpeg" length="45240822" />
+      <a10:updated>2019-01-20T05:54:40Z</a10:updated>
+      <itunes:duration>11310</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 04Tawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الرابع</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 05:54:50 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/04Tawheed/04Tawheed.mp3" type="audio/mpeg" length="23998255" />
+      <a10:updated>2019-01-20T05:54:50Z</a10:updated>
+      <itunes:duration>6000</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الرابع</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 05Tawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الخامس</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:48:24 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/04Tawheed/05Tawheed.mp3" type="audio/mpeg" length="15804270" />
+      <a10:updated>2019-01-20T03:48:24Z</a10:updated>
+      <itunes:duration>3951</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس الخامس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 06Tawheed</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السادس</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:49:03 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/04Tawheed/06Tawheed.mp3" type="audio/mpeg" length="28448162" />
+      <a10:updated>2019-01-20T03:49:03Z</a10:updated>
+      <itunes:duration>7112</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>04 كتاب التوحيد لمحمد بن عبدالوهاب - المجلس السادس</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - kashfalshobohaat</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>05 كشف الشبهات لمحمد بن عبدالوهاب</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:51:31 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/05kashfalshobohaat/kashfalshobohaat.mp3" type="audio/mpeg" length="43895411" />
+      <a10:updated>2019-01-20T03:51:31Z</a10:updated>
+      <itunes:duration>10974</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>05 كشف الشبهات لمحمد بن عبدالوهاب</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - waseteyyah1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>06 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة – المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:50:41 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/06waseteyyah/waseteyyah1.mp3" type="audio/mpeg" length="24057501" />
+      <a10:updated>2019-01-20T03:50:41Z</a10:updated>
+      <itunes:duration>6014</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة – المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - waseteyyah2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>06 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:51:38 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/06waseteyyah/waseteyyah2.mp3" type="audio/mpeg" length="14605667" />
+      <a10:updated>2019-01-20T03:51:38Z</a10:updated>
+      <itunes:duration>3651</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - waseteyyah3</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>06 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثالث</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:52:08 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/06waseteyyah/waseteyyah3.mp3" type="audio/mpeg" length="8914631" />
+      <a10:updated>2019-01-20T03:52:08Z</a10:updated>
+      <itunes:duration>2229</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>06 العقيدة الواسطية لشيخ الإسلام ابن تيميَّة - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - qawae3d4</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>07 القواعد الأربع لمحمد بن عبدالوهاب</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:52:32 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/07qawae3d4/qawae3d4.mp3" type="audio/mpeg" length="14662510" />
+      <a10:updated>2019-01-20T03:52:32Z</a10:updated>
+      <itunes:duration>3666</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>07 القواعد الأربع لمحمد بن عبدالوهاب</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 40nawaweyyah1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>08 الأربعين النووية لشرف الدين النووي - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:54:51 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/0840nawaweyyah/40nawaweyyah1.mp3" type="audio/mpeg" length="43019368" />
+      <a10:updated>2019-01-20T03:54:51Z</a10:updated>
+      <itunes:duration>10755</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 الأربعين النووية لشرف الدين النووي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 40nawaweyyah2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>08 الأربعين النووية لشرف الدين النووي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:54:06 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/0840nawaweyyah/40nawaweyyah2.mp3" type="audio/mpeg" length="23943607" />
+      <a10:updated>2019-01-20T03:54:06Z</a10:updated>
+      <itunes:duration>5986</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 الأربعين النووية لشرف الدين النووي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 40nawaweyyah3</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>08 الأربعين النووية لشرف الدين النووي - المجلس الثالث</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:54:48 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/0840nawaweyyah/40nawaweyyah3.mp3" type="audio/mpeg" length="11080913" />
+      <a10:updated>2019-01-20T03:54:48Z</a10:updated>
+      <itunes:duration>2770</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>08 الأربعين النووية لشرف الدين النووي - المجلس الثالث</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Kawa3ed-fekheya</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>09 منظومة القواعد الفقهية لعبدالرحمن السعدي</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:56:11 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/09Kawa3ed-fekheya/Kawa3ed-fekheya.mp3" type="audio/mpeg" length="24007241" />
+      <a10:updated>2019-01-20T03:56:11Z</a10:updated>
+      <itunes:duration>6002</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>09 منظومة القواعد الفقهية لعبدالرحمن السعدي</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - OsoolTafseer</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>10 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:57:35 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/10OsoolTafseer/OsoolTafseer.mp3" type="audio/mpeg" length="37991320" />
+      <a10:updated>2019-01-20T03:57:35Z</a10:updated>
+      <itunes:duration>9498</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>10 مقدمة في أصول التفسير لشيخ الإسلام ابن تيميَّة</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Alagrameyyah1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>12 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:59:04 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/12Alagrameyyah/Alagrameyyah1.mp3" type="audio/mpeg" length="15187908" />
+      <a10:updated>2019-01-20T03:59:04Z</a10:updated>
+      <itunes:duration>3797</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Fqh2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>11 المقدمة الفقهية الصغرى لصالح بن عبد الله العصيمي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:58:22 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/11fqh/Fqh2.mp3" type="audio/mpeg" length="14456584" />
+      <a10:updated>2019-01-20T03:58:22Z</a10:updated>
+      <itunes:duration>3614</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 المقدمة الفقهية الصغرى لصالح بن عبد الله العصيمي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Fqh1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>11 المقدمة الفقهية الصغرى لصالح بن عبد الله العصيمي - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 03:57:53 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/11fqh/Fqh1.mp3" type="audio/mpeg" length="24226693" />
+      <a10:updated>2019-01-20T03:57:53Z</a10:updated>
+      <itunes:duration>6057</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>11 المقدمة الفقهية الصغرى لصالح بن عبد الله العصيمي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Alagrameyyah2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>12 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 04:00:38 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/12Alagrameyyah/Alagrameyyah2.mp3" type="audio/mpeg" length="34535343" />
+      <a10:updated>2019-01-20T04:00:38Z</a10:updated>
+      <itunes:duration>8634</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>12 المقدمة الآجرامية لمحمد بن آجُرَّام - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Nokbah1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>13 نخبة الفِكَر لابن حجر العسقلاني - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 04:00:25 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/13Nokbah/Nokbah1.mp3" type="audio/mpeg" length="22390390" />
+      <a10:updated>2019-01-20T04:00:25Z</a10:updated>
+      <itunes:duration>5598</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 نخبة الفِكَر لابن حجر العسقلاني - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Nokbah2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>13 نخبة الفِكَر لابن حجر العسقلاني - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 04:01:15 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/13Nokbah/Nokbah2.mp3" type="audio/mpeg" length="14247813" />
+      <a10:updated>2019-01-20T04:01:15Z</a10:updated>
+      <itunes:duration>3562</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>13 نخبة الفِكَر لابن حجر العسقلاني - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - TafsirAlFateha1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>15 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 04:03:47 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/15TafsirAlFateha/TafsirAlFateha1.mp3" type="audio/mpeg" length="20826781" />
+      <a10:updated>2019-01-20T04:03:47Z</a10:updated>
+      <itunes:duration>5207</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>15 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Alwaraqat1</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>14 الورقات لأبي المعالي الجويني - المجلس الأول</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 04:02:16 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/14alwaraqat/Alwaraqat1.mp3" type="audio/mpeg" length="22711278" />
+      <a10:updated>2019-01-20T04:02:16Z</a10:updated>
+      <itunes:duration>5678</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>14 الورقات لأبي المعالي الجويني - المجلس الأول</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - Alwaraqat2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>14 الورقات لأبي المعالي الجويني - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 04:03:46 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/14alwaraqat/Alwaraqat2.mp3" type="audio/mpeg" length="38368319" />
+      <a10:updated>2019-01-20T04:03:46Z</a10:updated>
+      <itunes:duration>9592</itunes:duration>
+      <itunes:episode>31</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>14 الورقات لأبي المعالي الجويني - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - TafsirAlFateha2</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>15 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الثاني</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 04:04:12 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/15TafsirAlFateha/TafsirAlFateha2.mp3" type="audio/mpeg" length="11829269" />
+      <a10:updated>2019-01-20T04:04:12Z</a10:updated>
+      <itunes:duration>2957</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>15 تفسير الفاتحة وقصار المفصل لصالح بن عبد الله العصيمي - المجلس الثاني</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 01QA</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>01 الإجابة على أسئلة البرنامج</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 22 Feb 2019 11:35:34 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/QA/01QA.mp3" type="audio/mpeg" length="13579494" />
+      <a10:updated>2019-02-22T11:35:34Z</a10:updated>
+      <itunes:duration>849</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>01 الإجابة على أسئلة البرنامج</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 02QA</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>02 الإجابة على أسئلة البرنامج</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Fri, 22 Feb 2019 11:35:40 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/QA/02QA.mp3" type="audio/mpeg" length="21659063" />
+      <a10:updated>2019-02-22T11:35:40Z</a10:updated>
+      <itunes:duration>1354</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>02 الإجابة على أسئلة البرنامج</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 13nagm</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>35- نجم المنبهات عند ختم المهمات</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 06:02:56 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/13nagm.mp3" type="audio/mpeg" length="12138048" />
+      <a10:updated>2019-01-20T06:02:56Z</a10:updated>
+      <itunes:duration>2023</itunes:duration>
+      <itunes:episode>35</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>35- نجم المنبهات عند ختم المهمات</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 14Khatm</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>36- كلمة الختام</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 06:04:19 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/14Khatm.mp3" type="audio/mpeg" length="5130867" />
+      <a10:updated>2019-01-20T06:04:19Z</a10:updated>
+      <itunes:duration>321</itunes:duration>
+      <itunes:episode>36</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>36- كلمة الختام</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">برنامج مهمات العلم التاسع 1439 - 15Qasedah1439</guid>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+      <title>37- قصيدة الختام</title>
+      <description>• سلسلة : برنامج مهمات العلم التاسع 1439
+
+• الشيخ / د. صالح بن عبد الله بن حمد العُصَيمِيّ
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Sun, 20 Jan 2019 06:03:31 Z</pubDate>
+      <enclosure url="https://apis.j-eman.net/storage/J-eman/Aldoros-Baramij/MohmatAlElm/MohmatAlElm1439/15Qasedah1439.mp3" type="audio/mpeg" length="3447118" />
+      <a10:updated>2019-01-20T06:03:31Z</a10:updated>
+      <itunes:duration>431</itunes:duration>
+      <itunes:episode>37</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>37- قصيدة الختام</itunes:title>
+      <link>https://j-eman.net/sounds/lessons/05508151-d66a-4e73-9f1d-2ed98ac88ecb/1</link>
+    </item>
+  </channel>
+</rss>

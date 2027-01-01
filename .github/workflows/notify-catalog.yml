@@ -1,0 +1,41 @@
+name: إشعار تحديث الكتالوج
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.opml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: إرسال repository_dispatch إلى مستودع التطبيق
+        env:
+          GH_TOKEN: ${{ secrets.R_TOKEN }}
+          TARGET_REPO: dev-fos/islampodcast-miniapp
+          EVENT_TYPE: opml-updated
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::السر R_TOKEN غير مضاف في مستودع dev-fos/islampodcast"
+            exit 1
+          fi
+          SCOPES=$(curl -sI -H "Authorization: Bearer ${GH_TOKEN}" https://api.github.com/user | tr -d '\r' | grep -i '^x-oauth-scopes:' || true)
+          echo "نوع التوكن: ${SCOPES:-fine-grained (لا ترويسة x-oauth-scopes)}"
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${TARGET_REPO}")
+          echo "قراءة ${TARGET_REPO}: HTTP ${CODE}"
+          if [ "$CODE" != "200" ]; then
+            echo "::error::التوكن لا يستطيع الوصول إلى ${TARGET_REPO} (HTTP ${CODE}) — تأكد أن Resource owner هو dev-fos وأن المستودع مضاف في Repository access"
+            exit 1
+          fi
+          if ! gh api --method POST "repos/${TARGET_REPO}/dispatches" -f event_type="${EVENT_TYPE}"; then
+            echo "::error::التوكن يقرأ المستودع لكن الإرسال فشل — غالبًا صلاحية Contents ليست Read and write"
+            exit 1
+          fi
+          echo "تم إرسال حدث ${EVENT_TYPE} إلى ${TARGET_REPO}"

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>سورة الإخلاص | الشيخ د. عثمان بن محمد الخميس</title>
+    <link>https://othmanalkhamees.com/lesson/97</link>
+    <description>سلسلة «سورة الإخلاص» ضمن «التفسير» من دروس الشيخ د. عثمان بن محمد الخميس.</description>
+    <language>ar</language>
+    <lastBuildDate>Sat, 12 Dec 2026 04:16:15 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>سورة الإخلاص | الشيخ د. عثمان بن محمد الخميس</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg</url>
+      <title>سورة الإخلاص | الشيخ د. عثمان بن محمد الخميس</title>
+      <link>https://othmanalkhamees.com/lesson/97</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">سورة الإخلاص - audio_22t7msP0akk</guid>
+      <link>https://othmanalkhamees.com/lesson/97</link>
+      <title>1- تفسير سورة الإخلاص مختصرة - حلقة واحدة - دقيقتين</title>
+      <description>• سلسلة : سورة الإخلاص
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 20 Apr 2026 09:45:39 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_22t7msP0akk.m4a" type="audio/mp4" length="2275953" />
+      <a10:updated>2026-04-20T09:45:39Z</a10:updated>
+      <itunes:duration>141</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>1- تفسير سورة الإخلاص مختصرة - حلقة واحدة - دقيقتين</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/97</link>
+    </item>
+  </channel>
+</rss>

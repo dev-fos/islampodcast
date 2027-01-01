@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:a10="http://www.w3.org/2005/Atom" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0">
+  <channel permissionRevoked="" notes="">
+    <title>شرح الحديث القدسي " يا عبادي" | الشيخ د. عثمان بن محمد الخميس</title>
+    <link>https://othmanalkhamees.com/lesson/238</link>
+    <description>سلسلة «شرح الحديث القدسي " يا عبادي"» ضمن «الحديث» من دروس الشيخ د. عثمان بن محمد الخميس.</description>
+    <language>ar</language>
+    <lastBuildDate>Sat, 12 Dec 2026 04:18:45 Z</lastBuildDate>
+    <generator>mp3scraper v2023.9.19.0, mp3scrApi v2022.5.6.1, by Gary Gocek, http://www.gocek.org/software/</generator>
+    <podcast:locked>no</podcast:locked>
+    <itunes:image href="https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg" />
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam" />
+    </itunes:category>
+    <itunes:explicit>False</itunes:explicit>
+    <itunes:title>شرح الحديث القدسي " يا عبادي" | الشيخ د. عثمان بن محمد الخميس</itunes:title>
+    <itunes:author>إسلام بودكاست</itunes:author>
+    <itunes:complete>Yes</itunes:complete>
+    <itunes:type>Serial</itunes:type>
+    <image>
+      <url>https://www.othmanalkhamees.com/uploads/hero_bg_1784360475.jpg</url>
+      <title>شرح الحديث القدسي " يا عبادي" | الشيخ د. عثمان بن محمد الخميس</title>
+      <link>https://othmanalkhamees.com/lesson/238</link>
+    </image>
+    <item>
+      <guid isPermaLink="false">شرح الحديث القدسي " يا عبادي" - audio_3Cr-D6jjA8M</guid>
+      <link>https://othmanalkhamees.com/lesson/238</link>
+      <title>1- شرح الحديث القدسي يا عبادي/ محاضرة كاملة/الشيخ عثمان الخميس</title>
+      <description>• سلسلة : شرح الحديث القدسي " يا عبادي"
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 04 May 2026 08:15:27 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_3Cr-D6jjA8M.m4a" type="audio/mp4" length="53432292" />
+      <a10:updated>2026-05-04T08:15:27Z</a10:updated>
+      <itunes:duration>3302</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>1- شرح الحديث القدسي يا عبادي/ محاضرة كاملة/الشيخ عثمان الخميس</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/238</link>
+    </item>
+    <item>
+      <guid isPermaLink="false">شرح الحديث القدسي " يا عبادي" - audio_1JkVZSwMq3Q</guid>
+      <link>https://othmanalkhamees.com/lesson/238</link>
+      <title>2- شرح الحديث القدسي “يا عبادي” - عثمان الخميس</title>
+      <description>• سلسلة : شرح الحديث القدسي " يا عبادي"
+
+• الشيخ / د. عثمان بن محمد الخميس
+
+• للمزيد , تابعنا على قناة التيليجرام :
+https://t.me/islampodcast1</description>
+      <pubDate>Mon, 04 May 2026 08:15:46 Z</pubDate>
+      <enclosure url="https://othmanalkhamees.com/uploads/audio/altafseer/audio_1JkVZSwMq3Q.m4a" type="audio/mp4" length="62386931" />
+      <a10:updated>2026-05-04T08:15:46Z</a10:updated>
+      <itunes:duration>3855</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>2- شرح الحديث القدسي “يا عبادي” - عثمان الخميس</itunes:title>
+      <link>https://othmanalkhamees.com/lesson/238</link>
+    </item>
+  </channel>
+</rss>
